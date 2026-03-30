@@ -1,0 +1,721 @@
+City,Month,Disaster,Value,Unit,Threshold,Above/Below,Severity,Scale,Year
+New York City,2027-01,Heatwave,8.6,°C,32.0,Below,Low,3,2027
+New York City,2027-02,Heatwave,12.56,°C,32.0,Below,Medium,4,2027
+New York City,2027-03,Heatwave,8.6,°C,32.0,Below,Low,3,2027
+New York City,2027-04,Heatwave,14.31,°C,32.0,Below,Medium,4,2027
+New York City,2027-05,Heatwave,19.32,°C,32.0,Below,Medium,5,2027
+New York City,2027-06,Heatwave,29.6,°C,32.0,Below,High,7,2027
+New York City,2027-07,Heatwave,29.63,°C,32.0,Below,High,7,2027
+New York City,2027-08,Heatwave,29.62,°C,32.0,Below,High,7,2027
+New York City,2027-09,Heatwave,29.61,°C,32.0,Below,High,7,2027
+New York City,2027-10,Heatwave,24.43,°C,32.0,Below,High,6,2027
+New York City,2027-11,Heatwave,14.02,°C,32.0,Below,Medium,4,2027
+New York City,2027-12,Heatwave,13.09,°C,32.0,Below,Medium,4,2027
+New York City,2027-01,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+New York City,2027-02,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+New York City,2027-03,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+New York City,2027-04,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+New York City,2027-05,Drought,0.02,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-05,Flood,0.02,mm,50.0,Below,Low,1,2027
+New York City,2027-06,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+New York City,2027-07,Drought,0.1,mm,0.0621003741262693,Above,Low,1,2027
+New York City,2027-07,Flood,0.1,mm,50.0,Below,Low,1,2027
+New York City,2027-08,Drought,2.71,mm,0.0621003741262693,Above,Medium,5,2027
+New York City,2027-08,Flood,2.71,mm,50.0,Below,Medium,5,2027
+New York City,2027-09,Drought,0.47,mm,0.0621003741262693,Above,Low,2,2027
+New York City,2027-09,Flood,0.47,mm,50.0,Below,Low,2,2027
+New York City,2027-10,Drought,3.16,mm,0.0621003741262693,Above,High,6,2027
+New York City,2027-10,Flood,3.16,mm,50.0,Below,High,6,2027
+New York City,2027-11,Drought,0.02,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-11,Flood,0.02,mm,50.0,Below,Low,1,2027
+New York City,2027-12,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2027
+New York City,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+New York City,2027-01,Hurricane,1019.6,hPa,1011.0,Above,High,7,2027
+New York City,2027-02,Hurricane,1026.08,hPa,1011.0,Above,Very High,8,2027
+New York City,2027-03,Hurricane,1019.62,hPa,1011.0,Above,High,7,2027
+New York City,2027-04,Hurricane,1012.42,hPa,1011.0,Above,High,6,2027
+New York City,2027-05,Hurricane,1010.47,hPa,1011.0,Below,Medium,5,2027
+New York City,2027-06,Hurricane,1015.32,hPa,1011.0,Above,High,6,2027
+New York City,2027-07,Hurricane,1019.6,hPa,1011.0,Above,High,7,2027
+New York City,2027-08,Hurricane,1019.2,hPa,1011.0,Above,High,7,2027
+New York City,2027-09,Hurricane,1024.08,hPa,1011.0,Above,Very High,8,2027
+New York City,2027-10,Hurricane,1013.44,hPa,1011.0,Above,High,6,2027
+New York City,2027-11,Hurricane,1021.19,hPa,1011.0,Above,High,8,2027
+New York City,2027-12,Hurricane,1009.36,hPa,1011.0,Below,Medium,5,2027
+New York City,2027-01,Windstorm,15.72,m/s,11.0,Above,High,7,2027
+New York City,2027-02,Windstorm,5.7,m/s,11.0,Below,Low,3,2027
+New York City,2027-03,Windstorm,10.53,m/s,11.0,Below,Medium,5,2027
+New York City,2027-04,Windstorm,16.56,m/s,11.0,Above,High,8,2027
+New York City,2027-05,Windstorm,9.85,m/s,11.0,Below,Medium,5,2027
+New York City,2027-06,Windstorm,7.07,m/s,11.0,Below,Medium,4,2027
+New York City,2027-07,Windstorm,5.84,m/s,11.0,Below,Low,3,2027
+New York City,2027-08,Windstorm,5.99,m/s,11.0,Below,Low,3,2027
+New York City,2027-09,Windstorm,7.15,m/s,11.0,Below,Medium,4,2027
+New York City,2027-10,Windstorm,7.17,m/s,11.0,Below,Medium,4,2027
+New York City,2027-11,Windstorm,9.96,m/s,11.0,Below,Medium,5,2027
+New York City,2027-12,Windstorm,10.95,m/s,11.0,Below,Medium,5,2027
+San Francisco Bay Area,2027-01,Heatwave,12.72,°C,32.0,Below,Medium,4,2027
+San Francisco Bay Area,2027-02,Heatwave,16.12,°C,32.0,Below,Medium,4,2027
+San Francisco Bay Area,2027-03,Heatwave,12.86,°C,32.0,Below,Medium,4,2027
+San Francisco Bay Area,2027-04,Heatwave,16.79,°C,32.0,Below,Medium,4,2027
+San Francisco Bay Area,2027-05,Heatwave,20.09,°C,32.0,Below,Medium,5,2027
+San Francisco Bay Area,2027-06,Heatwave,24.96,°C,32.0,Below,High,6,2027
+San Francisco Bay Area,2027-07,Heatwave,26.96,°C,32.0,Below,High,6,2027
+San Francisco Bay Area,2027-08,Heatwave,26.81,°C,32.0,Below,High,6,2027
+San Francisco Bay Area,2027-09,Heatwave,26.52,°C,32.0,Below,High,6,2027
+San Francisco Bay Area,2027-10,Heatwave,24.34,°C,32.0,Below,High,6,2027
+San Francisco Bay Area,2027-11,Heatwave,17.4,°C,32.0,Below,Medium,5,2027
+San Francisco Bay Area,2027-12,Heatwave,16.26,°C,32.0,Below,Medium,4,2027
+San Francisco Bay Area,2027-01,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-02,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-03,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-04,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-05,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-06,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-07,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-08,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-09,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-10,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-11,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-12,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2027
+San Francisco Bay Area,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+San Francisco Bay Area,2027-01,Tornado,1023.17,hPa,1011.0,Above,Very High,8,2027
+San Francisco Bay Area,2027-02,Tornado,1026.65,hPa,1011.0,Above,Very High,9,2027
+San Francisco Bay Area,2027-03,Tornado,1014.69,hPa,1011.0,Above,High,6,2027
+San Francisco Bay Area,2027-04,Tornado,1013.96,hPa,1011.0,Above,High,6,2027
+San Francisco Bay Area,2027-05,Tornado,1013.46,hPa,1011.0,Above,High,6,2027
+San Francisco Bay Area,2027-06,Tornado,1013.61,hPa,1011.0,Above,High,6,2027
+San Francisco Bay Area,2027-07,Tornado,1016.73,hPa,1011.0,Above,High,7,2027
+San Francisco Bay Area,2027-08,Tornado,1017.26,hPa,1011.0,Above,High,7,2027
+San Francisco Bay Area,2027-09,Tornado,1020.85,hPa,1011.0,Above,High,7,2027
+San Francisco Bay Area,2027-10,Tornado,1014.02,hPa,1011.0,Above,High,6,2027
+San Francisco Bay Area,2027-11,Tornado,1023.69,hPa,1011.0,Above,Very High,8,2027
+San Francisco Bay Area,2027-12,Tornado,1014.63,hPa,1011.0,Above,High,6,2027
+San Francisco Bay Area,2027-01,Windstorm,13.83,m/s,11.0,Above,High,7,2027
+San Francisco Bay Area,2027-02,Windstorm,2.59,m/s,11.0,Below,Low,2,2027
+San Francisco Bay Area,2027-03,Windstorm,9.57,m/s,11.0,Below,Medium,5,2027
+San Francisco Bay Area,2027-04,Windstorm,9.57,m/s,11.0,Below,Medium,5,2027
+San Francisco Bay Area,2027-05,Windstorm,10.52,m/s,11.0,Below,Medium,5,2027
+San Francisco Bay Area,2027-06,Windstorm,3.86,m/s,11.0,Below,Low,2,2027
+San Francisco Bay Area,2027-07,Windstorm,5.33,m/s,11.0,Below,Low,3,2027
+San Francisco Bay Area,2027-08,Windstorm,2.72,m/s,11.0,Below,Low,2,2027
+San Francisco Bay Area,2027-09,Windstorm,3.49,m/s,11.0,Below,Low,2,2027
+San Francisco Bay Area,2027-10,Windstorm,3.49,m/s,11.0,Below,Low,2,2027
+San Francisco Bay Area,2027-11,Windstorm,6.38,m/s,11.0,Below,Medium,3,2027
+San Francisco Bay Area,2027-12,Windstorm,16.02,m/s,11.0,Above,High,7,2027
+Los Angeles,2027-01,Heatwave,14.1,°C,32.0,Below,Medium,4,2027
+Los Angeles,2027-02,Heatwave,17.08,°C,32.0,Below,Medium,5,2027
+Los Angeles,2027-03,Heatwave,14.8,°C,32.0,Below,Medium,4,2027
+Los Angeles,2027-04,Heatwave,20.79,°C,32.0,Below,Medium,5,2027
+Los Angeles,2027-05,Heatwave,25.77,°C,32.0,Below,High,6,2027
+Los Angeles,2027-06,Heatwave,34.72,°C,32.0,Above,Very High,8,2027
+Los Angeles,2027-07,Heatwave,35.58,°C,32.0,Above,Very High,8,2027
+Los Angeles,2027-08,Heatwave,35.58,°C,32.0,Above,Very High,8,2027
+Los Angeles,2027-09,Heatwave,35.53,°C,32.0,Above,Very High,8,2027
+Los Angeles,2027-10,Heatwave,27.68,°C,32.0,Below,High,7,2027
+Los Angeles,2027-11,Heatwave,16.05,°C,32.0,Below,Medium,4,2027
+Los Angeles,2027-12,Heatwave,12.1,°C,32.0,Below,Medium,4,2027
+Los Angeles,2027-01,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-02,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-03,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-04,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-05,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-06,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-07,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-08,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-09,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-10,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-11,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-12,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2027
+Los Angeles,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Los Angeles,2027-01,Tornado,1024.98,hPa,1011.0,Above,Very High,8,2027
+Los Angeles,2027-02,Tornado,1024.3,hPa,1011.0,Above,Very High,8,2027
+Los Angeles,2027-03,Tornado,1009.72,hPa,1011.0,Below,Medium,5,2027
+Los Angeles,2027-04,Tornado,1007.92,hPa,1011.0,Below,Medium,5,2027
+Los Angeles,2027-05,Tornado,1009.7,hPa,1011.0,Below,Medium,5,2027
+Los Angeles,2027-06,Tornado,1008.18,hPa,1011.0,Below,Medium,5,2027
+Los Angeles,2027-07,Tornado,1012.63,hPa,1011.0,Above,High,6,2027
+Los Angeles,2027-08,Tornado,1016.21,hPa,1011.0,Above,High,7,2027
+Los Angeles,2027-09,Tornado,1018.12,hPa,1011.0,Above,High,7,2027
+Los Angeles,2027-10,Tornado,1016.25,hPa,1011.0,Above,High,7,2027
+Los Angeles,2027-11,Tornado,1023.05,hPa,1011.0,Above,Very High,8,2027
+Los Angeles,2027-12,Tornado,1021.56,hPa,1011.0,Above,High,8,2027
+Los Angeles,2027-01,Windstorm,15.44,m/s,11.0,Above,High,7,2027
+Los Angeles,2027-02,Windstorm,3.91,m/s,11.0,Below,Low,2,2027
+Los Angeles,2027-03,Windstorm,13.55,m/s,11.0,Above,High,6,2027
+Los Angeles,2027-04,Windstorm,12.34,m/s,11.0,Above,High,6,2027
+Los Angeles,2027-05,Windstorm,12.04,m/s,11.0,Above,High,6,2027
+Los Angeles,2027-06,Windstorm,6.5,m/s,11.0,Below,Medium,3,2027
+Los Angeles,2027-07,Windstorm,4.41,m/s,11.0,Below,Low,2,2027
+Los Angeles,2027-08,Windstorm,4.68,m/s,11.0,Below,Low,3,2027
+Los Angeles,2027-09,Windstorm,7.42,m/s,11.0,Below,Medium,4,2027
+Los Angeles,2027-10,Windstorm,7.57,m/s,11.0,Below,Medium,4,2027
+Los Angeles,2027-11,Windstorm,6.24,m/s,11.0,Below,Low,3,2027
+Los Angeles,2027-12,Windstorm,16.51,m/s,11.0,Above,High,8,2027
+Chicago,2027-01,Heatwave,14.02,°C,32.0,Below,Medium,4,2027
+Chicago,2027-02,Heatwave,13.99,°C,32.0,Below,Medium,4,2027
+Chicago,2027-03,Heatwave,10.7,°C,32.0,Below,Low,3,2027
+Chicago,2027-04,Heatwave,20.57,°C,32.0,Below,Medium,5,2027
+Chicago,2027-05,Heatwave,22.48,°C,32.0,Below,High,6,2027
+Chicago,2027-06,Heatwave,32.48,°C,32.0,Above,High,8,2027
+Chicago,2027-07,Heatwave,37.33,°C,32.0,Above,Very High,9,2027
+Chicago,2027-08,Heatwave,32.23,°C,32.0,Above,High,7,2027
+Chicago,2027-09,Heatwave,32.26,°C,32.0,Above,High,8,2027
+Chicago,2027-10,Heatwave,24.11,°C,32.0,Below,High,6,2027
+Chicago,2027-11,Heatwave,14.32,°C,32.0,Below,Medium,4,2027
+Chicago,2027-12,Heatwave,14.28,°C,32.0,Below,Medium,4,2027
+Chicago,2027-01,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-02,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-03,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-04,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-05,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-06,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-07,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-08,Drought,0.45,mm,0.0115479307937854,Above,Low,2,2027
+Chicago,2027-08,Flood,0.45,mm,50.0,Below,Low,2,2027
+Chicago,2027-09,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-10,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-11,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-12,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2027
+Chicago,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Chicago,2027-01,Hurricane,1011.37,hPa,1011.0,Above,High,6,2027
+Chicago,2027-02,Hurricane,1022.29,hPa,1011.0,Above,High,8,2027
+Chicago,2027-03,Hurricane,1018.39,hPa,1011.0,Above,High,7,2027
+Chicago,2027-04,Hurricane,1010.71,hPa,1011.0,Below,High,6,2027
+Chicago,2027-05,Hurricane,1008.83,hPa,1011.0,Below,Medium,5,2027
+Chicago,2027-06,Hurricane,1015.91,hPa,1011.0,Above,High,7,2027
+Chicago,2027-07,Hurricane,1018.41,hPa,1011.0,Above,High,7,2027
+Chicago,2027-08,Hurricane,1019.46,hPa,1011.0,Above,High,7,2027
+Chicago,2027-09,Hurricane,1025.94,hPa,1011.0,Above,Very High,8,2027
+Chicago,2027-10,Hurricane,1012.39,hPa,1011.0,Above,High,6,2027
+Chicago,2027-11,Hurricane,1015.25,hPa,1011.0,Above,High,6,2027
+Chicago,2027-12,Hurricane,1008.77,hPa,1011.0,Below,Medium,5,2027
+Chicago,2027-01,Windstorm,12.77,m/s,11.0,Above,High,6,2027
+Chicago,2027-02,Windstorm,6.8,m/s,11.0,Below,Medium,3,2027
+Chicago,2027-03,Windstorm,10.01,m/s,11.0,Below,Medium,5,2027
+Chicago,2027-04,Windstorm,12.75,m/s,11.0,Above,High,6,2027
+Chicago,2027-05,Windstorm,8.67,m/s,11.0,Below,Medium,4,2027
+Chicago,2027-06,Windstorm,4.6,m/s,11.0,Below,Low,3,2027
+Chicago,2027-07,Windstorm,3.76,m/s,11.0,Below,Low,2,2027
+Chicago,2027-08,Windstorm,6.99,m/s,11.0,Below,Medium,4,2027
+Chicago,2027-09,Windstorm,6.12,m/s,11.0,Below,Low,3,2027
+Chicago,2027-10,Windstorm,6.35,m/s,11.0,Below,Medium,3,2027
+Chicago,2027-11,Windstorm,10.05,m/s,11.0,Below,Medium,5,2027
+Chicago,2027-12,Windstorm,10.5,m/s,11.0,Below,Medium,5,2027
+Houston,2027-01,Heatwave,13.85,°C,32.0,Below,Medium,4,2027
+Houston,2027-02,Heatwave,25.64,°C,32.0,Below,High,6,2027
+Houston,2027-03,Heatwave,26.08,°C,32.0,Below,High,6,2027
+Houston,2027-04,Heatwave,30.49,°C,32.0,Below,High,7,2027
+Houston,2027-05,Heatwave,35.68,°C,32.0,Above,Very High,8,2027
+Houston,2027-06,Heatwave,42.81,°C,32.0,Above,Very High,10,2027
+Houston,2027-07,Heatwave,44.23,°C,32.0,Above,Very High,10,2027
+Houston,2027-08,Heatwave,42.58,°C,32.0,Above,Very High,10,2027
+Houston,2027-09,Heatwave,39.04,°C,32.0,Above,Very High,9,2027
+Houston,2027-10,Heatwave,34.8,°C,32.0,Above,Very High,8,2027
+Houston,2027-11,Heatwave,25.54,°C,32.0,Below,High,6,2027
+Houston,2027-12,Heatwave,16.92,°C,32.0,Below,Medium,4,2027
+Houston,2027-01,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-02,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-03,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-04,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-05,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-06,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-07,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-08,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-09,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-10,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-11,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-12,Drought,0.0,mm,0.0,Above,Low,1,2027
+Houston,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Houston,2027-01,Tornado,1022.09,hPa,1011.0,Above,High,8,2027
+Houston,2027-02,Tornado,1021.26,hPa,1011.0,Above,High,8,2027
+Houston,2027-03,Tornado,1009.65,hPa,1011.0,Below,Medium,5,2027
+Houston,2027-04,Tornado,1009.79,hPa,1011.0,Below,Medium,5,2027
+Houston,2027-05,Tornado,1007.56,hPa,1011.0,Below,Medium,5,2027
+Houston,2027-06,Tornado,1009.09,hPa,1011.0,Below,Medium,5,2027
+Houston,2027-07,Tornado,1008.41,hPa,1011.0,Below,Medium,5,2027
+Houston,2027-08,Tornado,1013.26,hPa,1011.0,Above,High,6,2027
+Houston,2027-09,Tornado,1014.21,hPa,1011.0,Above,High,6,2027
+Houston,2027-10,Tornado,1017.19,hPa,1011.0,Above,High,7,2027
+Houston,2027-11,Tornado,1021.85,hPa,1011.0,Above,High,8,2027
+Houston,2027-12,Tornado,1021.98,hPa,1011.0,Above,High,8,2027
+Houston,2027-01,Windstorm,3.16,m/s,11.0,Below,Low,2,2027
+Houston,2027-02,Windstorm,7.0,m/s,11.0,Below,Medium,4,2027
+Houston,2027-03,Windstorm,12.11,m/s,11.0,Above,High,6,2027
+Houston,2027-04,Windstorm,13.9,m/s,11.0,Above,High,7,2027
+Houston,2027-05,Windstorm,6.89,m/s,11.0,Below,Medium,4,2027
+Houston,2027-06,Windstorm,10.24,m/s,11.0,Below,Medium,5,2027
+Houston,2027-07,Windstorm,6.47,m/s,11.0,Below,Medium,3,2027
+Houston,2027-08,Windstorm,6.97,m/s,11.0,Below,Medium,4,2027
+Houston,2027-09,Windstorm,7.59,m/s,11.0,Below,Medium,4,2027
+Houston,2027-10,Windstorm,9.73,m/s,11.0,Below,Medium,5,2027
+Houston,2027-11,Windstorm,3.16,m/s,11.0,Below,Low,2,2027
+Houston,2027-12,Windstorm,4.1,m/s,11.0,Below,Low,2,2027
+London,2027-01,Heatwave,12.24,°C,32.0,Below,Medium,4,2027
+London,2027-02,Heatwave,11.05,°C,32.0,Below,Medium,3,2027
+London,2027-03,Heatwave,8.22,°C,32.0,Below,Low,3,2027
+London,2027-04,Heatwave,12.76,°C,32.0,Below,Medium,4,2027
+London,2027-05,Heatwave,16.04,°C,32.0,Below,Medium,4,2027
+London,2027-06,Heatwave,18.41,°C,32.0,Below,Medium,5,2027
+London,2027-07,Heatwave,22.13,°C,32.0,Below,Medium,5,2027
+London,2027-08,Heatwave,19.57,°C,32.0,Below,Medium,5,2027
+London,2027-09,Heatwave,21.94,°C,32.0,Below,Medium,5,2027
+London,2027-10,Heatwave,18.41,°C,32.0,Below,Medium,5,2027
+London,2027-11,Heatwave,13.25,°C,32.0,Below,Medium,4,2027
+London,2027-12,Heatwave,12.76,°C,32.0,Below,Medium,4,2027
+London,2027-01,Drought,0.07,mm,0.0118871893843536,Above,Low,1,2027
+London,2027-01,Flood,0.07,mm,50.0,Below,Low,1,2027
+London,2027-02,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-03,Drought,0.01,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-03,Flood,0.01,mm,50.0,Below,Low,1,2027
+London,2027-04,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-05,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-06,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-07,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-08,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-09,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-10,Drought,0.07,mm,0.0118871893843536,Above,Low,1,2027
+London,2027-10,Flood,0.07,mm,50.0,Below,Low,1,2027
+London,2027-11,Drought,0.26,mm,0.0118871893843536,Above,Low,1,2027
+London,2027-11,Flood,0.26,mm,50.0,Below,Low,1,2027
+London,2027-12,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2027
+London,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+London,2027-01,Hurricane,999.14,hPa,1011.0,Below,Medium,3,2027
+London,2027-02,Hurricane,1014.64,hPa,1011.0,Above,High,6,2027
+London,2027-03,Hurricane,1018.36,hPa,1011.0,Above,High,7,2027
+London,2027-04,Hurricane,1006.63,hPa,1011.0,Below,Medium,5,2027
+London,2027-05,Hurricane,1017.45,hPa,1011.0,Above,High,7,2027
+London,2027-06,Hurricane,1025.48,hPa,1011.0,Above,Very High,8,2027
+London,2027-07,Hurricane,1021.74,hPa,1011.0,Above,High,8,2027
+London,2027-08,Hurricane,1022.8,hPa,1011.0,Above,Very High,8,2027
+London,2027-09,Hurricane,1021.87,hPa,1011.0,Above,High,8,2027
+London,2027-10,Hurricane,999.37,hPa,1011.0,Below,Medium,3,2027
+London,2027-11,Hurricane,1012.64,hPa,1011.0,Above,High,6,2027
+London,2027-12,Hurricane,992.06,hPa,1011.0,Below,Low,2,2027
+London,2027-01,Windstorm,11.76,m/s,11.0,Above,High,6,2027
+London,2027-02,Windstorm,10.95,m/s,11.0,Below,Medium,5,2027
+London,2027-03,Windstorm,7.32,m/s,11.0,Below,Medium,4,2027
+London,2027-04,Windstorm,9.93,m/s,11.0,Below,Medium,5,2027
+London,2027-05,Windstorm,8.31,m/s,11.0,Below,Medium,4,2027
+London,2027-06,Windstorm,5.25,m/s,11.0,Below,Low,3,2027
+London,2027-07,Windstorm,6.32,m/s,11.0,Below,Medium,3,2027
+London,2027-08,Windstorm,7.09,m/s,11.0,Below,Medium,4,2027
+London,2027-09,Windstorm,7.06,m/s,11.0,Below,Medium,4,2027
+London,2027-10,Windstorm,8.88,m/s,11.0,Below,Medium,4,2027
+London,2027-11,Windstorm,11.39,m/s,11.0,Above,Medium,5,2027
+London,2027-12,Windstorm,21.78,m/s,11.0,Above,Very High,10,2027
+Vancouver,2027-01,Heatwave,13.98,°C,32.0,Below,Medium,4,2027
+Vancouver,2027-02,Heatwave,12.33,°C,32.0,Below,Medium,4,2027
+Vancouver,2027-03,Heatwave,7.61,°C,32.0,Below,Low,3,2027
+Vancouver,2027-04,Heatwave,15.34,°C,32.0,Below,Medium,4,2027
+Vancouver,2027-05,Heatwave,16.15,°C,32.0,Below,Medium,4,2027
+Vancouver,2027-06,Heatwave,17.99,°C,32.0,Below,Medium,5,2027
+Vancouver,2027-07,Heatwave,24.17,°C,32.0,Below,High,6,2027
+Vancouver,2027-08,Heatwave,18.3,°C,32.0,Below,Medium,5,2027
+Vancouver,2027-09,Heatwave,22.29,°C,32.0,Below,High,6,2027
+Vancouver,2027-10,Heatwave,17.25,°C,32.0,Below,Medium,5,2027
+Vancouver,2027-11,Heatwave,15.22,°C,32.0,Below,Medium,4,2027
+Vancouver,2027-12,Heatwave,14.88,°C,32.0,Below,Medium,4,2027
+Vancouver,2027-01,Drought,0.18,mm,0.017498252703758,Above,Low,1,2027
+Vancouver,2027-01,Flood,0.18,mm,50.0,Below,Low,1,2027
+Vancouver,2027-02,Drought,0.01,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-02,Flood,0.01,mm,50.0,Below,Low,1,2027
+Vancouver,2027-03,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-04,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-05,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-06,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-07,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-08,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-09,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-10,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-11,Drought,0.06,mm,0.017498252703758,Above,Low,1,2027
+Vancouver,2027-11,Flood,0.06,mm,50.0,Below,Low,1,2027
+Vancouver,2027-12,Drought,0.0,mm,0.017498252703758,Below,Low,1,2027
+Vancouver,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Vancouver,2027-01,Hurricane,1006.64,hPa,1011.0,Below,Medium,5,2027
+Vancouver,2027-02,Hurricane,1018.32,hPa,1011.0,Above,High,7,2027
+Vancouver,2027-03,Hurricane,1021.71,hPa,1011.0,Above,High,8,2027
+Vancouver,2027-04,Hurricane,1012.48,hPa,1011.0,Above,High,6,2027
+Vancouver,2027-05,Hurricane,1007.6,hPa,1011.0,Below,Medium,5,2027
+Vancouver,2027-06,Hurricane,1025.34,hPa,1011.0,Above,Very High,8,2027
+Vancouver,2027-07,Hurricane,1024.85,hPa,1011.0,Above,Very High,8,2027
+Vancouver,2027-08,Hurricane,1026.37,hPa,1011.0,Above,Very High,9,2027
+Vancouver,2027-09,Hurricane,1027.74,hPa,1011.0,Above,Very High,9,2027
+Vancouver,2027-10,Hurricane,1007.42,hPa,1011.0,Below,Medium,5,2027
+Vancouver,2027-11,Hurricane,1010.85,hPa,1011.0,Below,High,6,2027
+Vancouver,2027-12,Hurricane,1003.49,hPa,1011.0,Below,Medium,4,2027
+Vancouver,2027-01,Windstorm,17.38,m/s,11.0,Above,Very High,8,2027
+Vancouver,2027-02,Windstorm,11.15,m/s,11.0,Above,Medium,5,2027
+Vancouver,2027-03,Windstorm,13.14,m/s,11.0,Above,High,6,2027
+Vancouver,2027-04,Windstorm,12.04,m/s,11.0,Above,High,6,2027
+Vancouver,2027-05,Windstorm,8.16,m/s,11.0,Below,Medium,4,2027
+Vancouver,2027-06,Windstorm,4.13,m/s,11.0,Below,Low,2,2027
+Vancouver,2027-07,Windstorm,7.73,m/s,11.0,Below,Medium,4,2027
+Vancouver,2027-08,Windstorm,6.27,m/s,11.0,Below,Medium,3,2027
+Vancouver,2027-09,Windstorm,7.96,m/s,11.0,Below,Medium,4,2027
+Vancouver,2027-10,Windstorm,8.14,m/s,11.0,Below,Medium,4,2027
+Vancouver,2027-11,Windstorm,17.56,m/s,11.0,Above,Very High,8,2027
+Vancouver,2027-12,Windstorm,19.18,m/s,11.0,Above,Very High,9,2027
+Toronto,2027-01,Heatwave,16.17,°C,32.0,Below,Medium,4,2027
+Toronto,2027-02,Heatwave,16.01,°C,32.0,Below,Medium,4,2027
+Toronto,2027-03,Heatwave,8.13,°C,32.0,Below,Low,3,2027
+Toronto,2027-04,Heatwave,18.45,°C,32.0,Below,Medium,5,2027
+Toronto,2027-05,Heatwave,20.96,°C,32.0,Below,Medium,5,2027
+Toronto,2027-06,Heatwave,23.69,°C,32.0,Below,High,6,2027
+Toronto,2027-07,Heatwave,36.3,°C,32.0,Above,Very High,8,2027
+Toronto,2027-08,Heatwave,23.54,°C,32.0,Below,High,6,2027
+Toronto,2027-09,Heatwave,23.56,°C,32.0,Below,High,6,2027
+Toronto,2027-10,Heatwave,21.15,°C,32.0,Below,Medium,5,2027
+Toronto,2027-11,Heatwave,17.21,°C,32.0,Below,Medium,5,2027
+Toronto,2027-12,Heatwave,17.07,°C,32.0,Below,Medium,4,2027
+Toronto,2027-01,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-02,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-03,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-04,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-05,Drought,0.01,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-05,Flood,0.01,mm,50.0,Below,Low,1,2027
+Toronto,2027-06,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-07,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-08,Drought,1.18,mm,0.0492117484755135,Above,Low,3,2027
+Toronto,2027-08,Flood,1.18,mm,50.0,Below,Low,3,2027
+Toronto,2027-09,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-10,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-11,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-12,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2027
+Toronto,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toronto,2027-01,Hurricane,1011.97,hPa,1011.0,Above,High,6,2027
+Toronto,2027-02,Hurricane,1026.42,hPa,1011.0,Above,Very High,9,2027
+Toronto,2027-03,Hurricane,1022.37,hPa,1011.0,Above,High,8,2027
+Toronto,2027-04,Hurricane,1010.99,hPa,1011.0,Below,High,6,2027
+Toronto,2027-05,Hurricane,1008.22,hPa,1011.0,Below,Medium,5,2027
+Toronto,2027-06,Hurricane,1019.88,hPa,1011.0,Above,High,7,2027
+Toronto,2027-07,Hurricane,1022.39,hPa,1011.0,Above,High,8,2027
+Toronto,2027-08,Hurricane,1023.89,hPa,1011.0,Above,Very High,8,2027
+Toronto,2027-09,Hurricane,1027.53,hPa,1011.0,Above,Very High,9,2027
+Toronto,2027-10,Hurricane,1013.58,hPa,1011.0,Above,High,6,2027
+Toronto,2027-11,Hurricane,1018.34,hPa,1011.0,Above,High,7,2027
+Toronto,2027-12,Hurricane,1007.86,hPa,1011.0,Below,Medium,5,2027
+Toronto,2027-01,Windstorm,10.07,m/s,11.0,Below,Medium,5,2027
+Toronto,2027-02,Windstorm,7.43,m/s,11.0,Below,Medium,4,2027
+Toronto,2027-03,Windstorm,7.93,m/s,11.0,Below,Medium,4,2027
+Toronto,2027-04,Windstorm,7.74,m/s,11.0,Below,Medium,4,2027
+Toronto,2027-05,Windstorm,8.17,m/s,11.0,Below,Medium,4,2027
+Toronto,2027-06,Windstorm,3.0,m/s,11.0,Below,Low,2,2027
+Toronto,2027-07,Windstorm,4.83,m/s,11.0,Below,Low,3,2027
+Toronto,2027-08,Windstorm,6.08,m/s,11.0,Below,Low,3,2027
+Toronto,2027-09,Windstorm,5.74,m/s,11.0,Below,Low,3,2027
+Toronto,2027-10,Windstorm,5.18,m/s,11.0,Below,Low,3,2027
+Toronto,2027-11,Windstorm,12.34,m/s,11.0,Above,High,6,2027
+Toronto,2027-12,Windstorm,12.38,m/s,11.0,Above,High,6,2027
+Tijuana,2027-01,Heatwave,21.82,°C,32.0,Below,Medium,5,2027
+Tijuana,2027-02,Heatwave,22.75,°C,32.0,Below,High,6,2027
+Tijuana,2027-03,Heatwave,22.67,°C,32.0,Below,High,6,2027
+Tijuana,2027-04,Heatwave,23.6,°C,32.0,Below,High,6,2027
+Tijuana,2027-05,Heatwave,32.43,°C,32.0,Above,High,8,2027
+Tijuana,2027-06,Heatwave,39.31,°C,32.0,Above,Very High,9,2027
+Tijuana,2027-07,Heatwave,41.62,°C,32.0,Above,Very High,9,2027
+Tijuana,2027-08,Heatwave,39.81,°C,32.0,Above,Very High,9,2027
+Tijuana,2027-09,Heatwave,37.6,°C,32.0,Above,Very High,9,2027
+Tijuana,2027-10,Heatwave,32.34,°C,32.0,Above,High,8,2027
+Tijuana,2027-11,Heatwave,22.68,°C,32.0,Below,High,6,2027
+Tijuana,2027-12,Heatwave,14.29,°C,32.0,Below,Medium,4,2027
+Tijuana,2027-01,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-02,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-03,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-04,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-05,Drought,0.0,mm,0.0002717856453949,Above,Low,1,2027
+Tijuana,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-06,Drought,0.02,mm,0.0002717856453949,Above,Low,1,2027
+Tijuana,2027-06,Flood,0.02,mm,50.0,Below,Low,1,2027
+Tijuana,2027-07,Drought,0.0,mm,0.0002717856453949,Above,Low,1,2027
+Tijuana,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-08,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-09,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-10,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-11,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-12,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2027
+Tijuana,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Tijuana,2027-01,Hurricane,1025.14,hPa,1011.0,Above,Very High,8,2027
+Tijuana,2027-02,Hurricane,1022.08,hPa,1011.0,Above,High,8,2027
+Tijuana,2027-03,Hurricane,1011.64,hPa,1011.0,Above,High,6,2027
+Tijuana,2027-04,Hurricane,1009.78,hPa,1011.0,Below,Medium,5,2027
+Tijuana,2027-05,Hurricane,1008.55,hPa,1011.0,Below,Medium,5,2027
+Tijuana,2027-06,Hurricane,1008.57,hPa,1011.0,Below,Medium,5,2027
+Tijuana,2027-07,Hurricane,1011.18,hPa,1011.0,Above,High,6,2027
+Tijuana,2027-08,Hurricane,1014.78,hPa,1011.0,Above,High,6,2027
+Tijuana,2027-09,Hurricane,1018.5,hPa,1011.0,Above,High,7,2027
+Tijuana,2027-10,Hurricane,1018.19,hPa,1011.0,Above,High,7,2027
+Tijuana,2027-11,Hurricane,1022.12,hPa,1011.0,Above,High,8,2027
+Tijuana,2027-12,Hurricane,1022.14,hPa,1011.0,Above,High,8,2027
+Tijuana,2027-01,Windstorm,6.91,m/s,11.0,Below,Medium,4,2027
+Tijuana,2027-02,Windstorm,4.99,m/s,11.0,Below,Low,3,2027
+Tijuana,2027-03,Windstorm,11.71,m/s,11.0,Above,High,6,2027
+Tijuana,2027-04,Windstorm,17.75,m/s,11.0,Above,Very High,8,2027
+Tijuana,2027-05,Windstorm,10.48,m/s,11.0,Below,Medium,5,2027
+Tijuana,2027-06,Windstorm,8.5,m/s,11.0,Below,Medium,4,2027
+Tijuana,2027-07,Windstorm,7.54,m/s,11.0,Below,Medium,4,2027
+Tijuana,2027-08,Windstorm,5.01,m/s,11.0,Below,Low,3,2027
+Tijuana,2027-09,Windstorm,5.14,m/s,11.0,Below,Low,3,2027
+Tijuana,2027-10,Windstorm,8.07,m/s,11.0,Below,Medium,4,2027
+Tijuana,2027-11,Windstorm,5.19,m/s,11.0,Below,Low,3,2027
+Tijuana,2027-12,Windstorm,13.44,m/s,11.0,Above,High,6,2027
+Toulouse,2027-01,Heatwave,13.57,°C,32.0,Below,Medium,4,2027
+Toulouse,2027-02,Heatwave,13.75,°C,32.0,Below,Medium,4,2027
+Toulouse,2027-03,Heatwave,9.3,°C,32.0,Below,Low,3,2027
+Toulouse,2027-04,Heatwave,17.12,°C,32.0,Below,Medium,5,2027
+Toulouse,2027-05,Heatwave,21.41,°C,32.0,Below,Medium,5,2027
+Toulouse,2027-06,Heatwave,24.01,°C,32.0,Below,High,6,2027
+Toulouse,2027-07,Heatwave,25.21,°C,32.0,Below,High,6,2027
+Toulouse,2027-08,Heatwave,24.09,°C,32.0,Below,High,6,2027
+Toulouse,2027-09,Heatwave,24.08,°C,32.0,Below,High,6,2027
+Toulouse,2027-10,Heatwave,21.98,°C,32.0,Below,Medium,5,2027
+Toulouse,2027-11,Heatwave,17.15,°C,32.0,Below,Medium,5,2027
+Toulouse,2027-12,Heatwave,15.7,°C,32.0,Below,Medium,4,2027
+Toulouse,2027-01,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-01,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-02,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-03,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-03,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-04,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-05,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-06,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-07,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-08,Drought,0.03,mm,0.0112221950109527,Above,Low,1,2027
+Toulouse,2027-08,Flood,0.03,mm,50.0,Below,Low,1,2027
+Toulouse,2027-09,Drought,0.02,mm,0.0112221950109527,Above,Low,1,2027
+Toulouse,2027-09,Flood,0.02,mm,50.0,Below,Low,1,2027
+Toulouse,2027-10,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-10,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-11,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-11,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-12,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2027
+Toulouse,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Toulouse,2027-01,Hurricane,1017.96,hPa,1011.0,Above,High,7,2027
+Toulouse,2027-02,Hurricane,1025.21,hPa,1011.0,Above,Very High,8,2027
+Toulouse,2027-03,Hurricane,1021.08,hPa,1011.0,Above,High,7,2027
+Toulouse,2027-04,Hurricane,1014.24,hPa,1011.0,Above,High,6,2027
+Toulouse,2027-05,Hurricane,1007.43,hPa,1011.0,Below,Medium,5,2027
+Toulouse,2027-06,Hurricane,1016.29,hPa,1011.0,Above,High,7,2027
+Toulouse,2027-07,Hurricane,1021.48,hPa,1011.0,Above,High,8,2027
+Toulouse,2027-08,Hurricane,1024.09,hPa,1011.0,Above,Very High,8,2027
+Toulouse,2027-09,Hurricane,1026.37,hPa,1011.0,Above,Very High,9,2027
+Toulouse,2027-10,Hurricane,1014.78,hPa,1011.0,Above,High,6,2027
+Toulouse,2027-11,Hurricane,1021.13,hPa,1011.0,Above,High,8,2027
+Toulouse,2027-12,Hurricane,1007.19,hPa,1011.0,Below,Medium,5,2027
+Toulouse,2027-01,Windstorm,12.88,m/s,11.0,Above,High,6,2027
+Toulouse,2027-02,Windstorm,11.84,m/s,11.0,Above,High,6,2027
+Toulouse,2027-03,Windstorm,13.06,m/s,11.0,Above,High,6,2027
+Toulouse,2027-04,Windstorm,8.29,m/s,11.0,Below,Medium,4,2027
+Toulouse,2027-05,Windstorm,8.88,m/s,11.0,Below,Medium,4,2027
+Toulouse,2027-06,Windstorm,3.87,m/s,11.0,Below,Low,2,2027
+Toulouse,2027-07,Windstorm,6.37,m/s,11.0,Below,Medium,3,2027
+Toulouse,2027-08,Windstorm,6.43,m/s,11.0,Below,Medium,3,2027
+Toulouse,2027-09,Windstorm,7.98,m/s,11.0,Below,Medium,4,2027
+Toulouse,2027-10,Windstorm,6.58,m/s,11.0,Below,Medium,3,2027
+Toulouse,2027-11,Windstorm,13.13,m/s,11.0,Above,High,6,2027
+Toulouse,2027-12,Windstorm,14.44,m/s,11.0,Above,High,7,2027
+Paris,2027-01,Heatwave,13.46,°C,32.0,Below,Medium,4,2027
+Paris,2027-02,Heatwave,13.03,°C,32.0,Below,Medium,4,2027
+Paris,2027-03,Heatwave,11.5,°C,32.0,Below,Medium,3,2027
+Paris,2027-04,Heatwave,16.1,°C,32.0,Below,Medium,4,2027
+Paris,2027-05,Heatwave,17.09,°C,32.0,Below,Medium,5,2027
+Paris,2027-06,Heatwave,20.88,°C,32.0,Below,Medium,5,2027
+Paris,2027-07,Heatwave,26.36,°C,32.0,Below,High,6,2027
+Paris,2027-08,Heatwave,20.56,°C,32.0,Below,Medium,5,2027
+Paris,2027-09,Heatwave,25.7,°C,32.0,Below,High,6,2027
+Paris,2027-10,Heatwave,18.28,°C,32.0,Below,Medium,5,2027
+Paris,2027-11,Heatwave,15.47,°C,32.0,Below,Medium,4,2027
+Paris,2027-12,Heatwave,14.97,°C,32.0,Below,Medium,4,2027
+Paris,2027-01,Drought,2.85,mm,0.0625721248745979,Above,High,6,2027
+Paris,2027-01,Flood,2.85,mm,50.0,Below,High,6,2027
+Paris,2027-02,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-02,Flood,0.02,mm,50.0,Below,Low,1,2027
+Paris,2027-03,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-03,Flood,0.01,mm,50.0,Below,Low,1,2027
+Paris,2027-04,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-04,Flood,0.0,mm,50.0,Below,Low,1,2027
+Paris,2027-05,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Paris,2027-06,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Paris,2027-07,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-07,Flood,0.01,mm,50.0,Below,Low,1,2027
+Paris,2027-08,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-08,Flood,0.01,mm,50.0,Below,Low,1,2027
+Paris,2027-09,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Paris,2027-10,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-10,Flood,0.02,mm,50.0,Below,Low,1,2027
+Paris,2027-11,Drought,0.09,mm,0.0625721248745979,Above,Low,1,2027
+Paris,2027-11,Flood,0.09,mm,50.0,Below,Low,1,2027
+Paris,2027-12,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2027
+Paris,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Paris,2027-01,Hurricane,1008.11,hPa,1011.0,Below,Medium,5,2027
+Paris,2027-02,Hurricane,1015.19,hPa,1011.0,Above,High,6,2027
+Paris,2027-03,Hurricane,1018.76,hPa,1011.0,Above,High,7,2027
+Paris,2027-04,Hurricane,1012.1,hPa,1011.0,Above,High,6,2027
+Paris,2027-05,Hurricane,1007.98,hPa,1011.0,Below,Medium,5,2027
+Paris,2027-06,Hurricane,1023.46,hPa,1011.0,Above,Very High,8,2027
+Paris,2027-07,Hurricane,1020.87,hPa,1011.0,Above,High,7,2027
+Paris,2027-08,Hurricane,1026.3,hPa,1011.0,Above,Very High,8,2027
+Paris,2027-09,Hurricane,1026.35,hPa,1011.0,Above,Very High,9,2027
+Paris,2027-10,Hurricane,1012.85,hPa,1011.0,Above,High,6,2027
+Paris,2027-11,Hurricane,1012.45,hPa,1011.0,Above,High,6,2027
+Paris,2027-12,Hurricane,1003.89,hPa,1011.0,Below,Medium,4,2027
+Paris,2027-01,Windstorm,17.23,m/s,11.0,Above,Very High,8,2027
+Paris,2027-02,Windstorm,9.47,m/s,11.0,Below,Medium,5,2027
+Paris,2027-03,Windstorm,9.9,m/s,11.0,Below,Medium,5,2027
+Paris,2027-04,Windstorm,13.23,m/s,11.0,Above,High,6,2027
+Paris,2027-05,Windstorm,7.0,m/s,11.0,Below,Medium,4,2027
+Paris,2027-06,Windstorm,2.68,m/s,11.0,Below,Low,2,2027
+Paris,2027-07,Windstorm,6.47,m/s,11.0,Below,Medium,3,2027
+Paris,2027-08,Windstorm,6.25,m/s,11.0,Below,Low,3,2027
+Paris,2027-09,Windstorm,7.97,m/s,11.0,Below,Medium,4,2027
+Paris,2027-10,Windstorm,7.76,m/s,11.0,Below,Medium,4,2027
+Paris,2027-11,Windstorm,15.1,m/s,11.0,Above,High,7,2027
+Paris,2027-12,Windstorm,18.76,m/s,11.0,Above,Very High,9,2027
+Amsterdam,2027-01,Heatwave,8.74,°C,32.0,Below,Low,3,2027
+Amsterdam,2027-02,Heatwave,9.17,°C,32.0,Below,Low,3,2027
+Amsterdam,2027-03,Heatwave,6.88,°C,32.0,Below,Low,2,2027
+Amsterdam,2027-04,Heatwave,15.37,°C,32.0,Below,Medium,4,2027
+Amsterdam,2027-05,Heatwave,17.61,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-06,Heatwave,17.84,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-07,Heatwave,20.62,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-08,Heatwave,18.04,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-09,Heatwave,21.04,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-10,Heatwave,17.82,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-11,Heatwave,17.25,°C,32.0,Below,Medium,5,2027
+Amsterdam,2027-12,Heatwave,15.74,°C,32.0,Below,Medium,4,2027
+Amsterdam,2027-01,Drought,0.28,mm,0.032008076122475,Above,Low,1,2027
+Amsterdam,2027-01,Flood,0.28,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-02,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-02,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-03,Drought,0.02,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-03,Flood,0.02,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-04,Drought,0.02,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-04,Flood,0.02,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-05,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-05,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-06,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-06,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-07,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-07,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-08,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-08,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-09,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-09,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-10,Drought,0.77,mm,0.032008076122475,Above,Low,2,2027
+Amsterdam,2027-10,Flood,0.77,mm,50.0,Below,Low,2,2027
+Amsterdam,2027-11,Drought,0.77,mm,0.032008076122475,Above,Low,2,2027
+Amsterdam,2027-11,Flood,0.77,mm,50.0,Below,Low,2,2027
+Amsterdam,2027-12,Drought,0.0,mm,0.032008076122475,Below,Low,1,2027
+Amsterdam,2027-12,Flood,0.0,mm,50.0,Below,Low,1,2027
+Amsterdam,2027-01,Hurricane,1004.57,hPa,1011.0,Below,Medium,4,2027
+Amsterdam,2027-02,Hurricane,1011.28,hPa,1011.0,Above,High,6,2027
+Amsterdam,2027-03,Hurricane,1016.92,hPa,1011.0,Above,High,7,2027
+Amsterdam,2027-04,Hurricane,1005.73,hPa,1011.0,Below,Medium,5,2027
+Amsterdam,2027-05,Hurricane,1009.95,hPa,1011.0,Below,Medium,5,2027
+Amsterdam,2027-06,Hurricane,1023.77,hPa,1011.0,Above,Very High,8,2027
+Amsterdam,2027-07,Hurricane,1016.93,hPa,1011.0,Above,High,7,2027
+Amsterdam,2027-08,Hurricane,1022.49,hPa,1011.0,Above,Very High,8,2027
+Amsterdam,2027-09,Hurricane,1021.84,hPa,1011.0,Above,High,8,2027
+Amsterdam,2027-10,Hurricane,1009.67,hPa,1011.0,Below,Medium,5,2027
+Amsterdam,2027-11,Hurricane,1010.9,hPa,1011.0,Below,High,6,2027
+Amsterdam,2027-12,Hurricane,997.46,hPa,1011.0,Below,Low,3,2027
+Amsterdam,2027-01,Windstorm,15.45,m/s,11.0,Above,High,7,2027
+Amsterdam,2027-02,Windstorm,10.83,m/s,11.0,Below,Medium,5,2027
+Amsterdam,2027-03,Windstorm,11.85,m/s,11.0,Above,High,6,2027
+Amsterdam,2027-04,Windstorm,7.81,m/s,11.0,Below,Medium,4,2027
+Amsterdam,2027-05,Windstorm,8.1,m/s,11.0,Below,Medium,4,2027
+Amsterdam,2027-06,Windstorm,4.65,m/s,11.0,Below,Low,3,2027
+Amsterdam,2027-07,Windstorm,5.37,m/s,11.0,Below,Low,3,2027
+Amsterdam,2027-08,Windstorm,10.94,m/s,11.0,Below,Medium,5,2027
+Amsterdam,2027-09,Windstorm,8.1,m/s,11.0,Below,Medium,4,2027
+Amsterdam,2027-10,Windstorm,10.22,m/s,11.0,Below,Medium,5,2027
+Amsterdam,2027-11,Windstorm,15.76,m/s,11.0,Above,High,7,2027
+Amsterdam,2027-12,Windstorm,21.28,m/s,11.0,Above,Very High,10,2027

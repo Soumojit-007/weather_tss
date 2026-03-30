@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NSS Weather</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <style>
+      :root {
+        --bg-dark: #050511;
+        --bg-purple: #1a1a40;
+        --accent: #7b2cbf;
+        --glass: rgba(255, 255, 255, 0.08);
+        --glass-border: rgba(255, 255, 255, 0.1);
+        --text-main: #ffffff;
+        --text-muted: #a2a8d3;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: var(--bg-dark);
+        color: var(--text-main);
+        font-family: "Outfit", sans-serif;
+        overflow-x: hidden;
+      }
+
+      /* --- BACKGROUND GRADIENTS --- */
+      .bg-glow {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        background: radial-gradient(
+          circle at 50% -20%,
+          #240046,
+          #10002b,
+          #050511
+        );
+      }
+
+      .blob {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(80px);
+        opacity: 0.4;
+        animation: float 10s infinite ease-in-out;
+      }
+      .blob-1 {
+        top: 20%;
+        left: 20%;
+        width: 400px;
+        height: 400px;
+        background: #3c096c;
+      }
+      .blob-2 {
+        bottom: 10%;
+        right: 10%;
+        width: 300px;
+        height: 300px;
+        background: #5a189a;
+        animation-delay: 2s;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translate(0, 0);
+        }
+        50% {
+          transform: translate(20px, -20px);
+        }
+      }
+
+      /* --- NAV --- */
+      nav {
+        padding: 25px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        top: 0;
+        width: 100%;
+        z-index: 100;
+        backdrop-filter: blur(5px);
+      }
+      .brand {
+        font-size: 1.4rem;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+      }
+      .menu-btn {
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      /* --- HERO SECTION --- */
+      .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        padding-top: 15vh;
+        position: relative;
+        z-index: 10;
+      }
+
+      h1 {
+        font-size: 4rem;
+        text-align: center;
+        line-height: 1.1;
+        margin-bottom: 40px;
+        background: linear-gradient(to bottom, #fff, #a2a8d3);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .search-bar {
+        background: white;
+        padding: 15px 25px;
+        border-radius: 50px;
+        width: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #333;
+        box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+        margin-bottom: 80px;
+        position: relative;
+        z-index: 20;
+      }
+      .search-bar input {
+        border: none;
+        outline: none;
+        flex: 1;
+        font-size: 1rem;
+        margin-left: 10px;
+        font-family: "Outfit", sans-serif;
+      }
+
+      /* --- ANIMATED CARDS CONTAINER --- */
+      .cards-wrapper {
+        position: relative;
+        width: 100%;
+        height: 400px; /* Space for animation */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        perspective: 1000px;
+        margin-top: 180px;
+      }
+
+      .glass-card {
+        background: linear-gradient(
+          145deg,
+          rgba(255, 255, 255, 0.1),
+          rgba(255, 255, 255, 0.02)
+        );
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 30px;
+        padding: 30px;
+        color: white;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        position: absolute; /* Stacked initially */
+        width: 280px;
+        height: 380px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        transition: box-shadow 0.3s;
+      }
+
+      /* Card Content Styling */
+      .card-temp {
+        font-size: 4rem;
+        font-weight: 600;
+      }
+      .card-city {
+        font-size: 1.1rem;
+        color: var(--text-muted);
+        margin-top: 10px;
+      }
+      .card-icon {
+        font-size: 3rem;
+        margin-bottom: 10px;
+      }
+      .card-footer {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        font-size: 0.9rem;
+        color: var(--text-muted);
+      }
+
+      /* Specific Initial Positions (Fanned Deck) */
+      #card-1 {
+        z-index: 1;
+        transform: translateX(-150px) rotate(-10deg) scale(0.9);
+        opacity: 0.7;
+        background: linear-gradient(
+          145deg,
+          rgba(40, 40, 80, 0.6),
+          rgba(20, 20, 40, 0.4)
+        );
+      }
+      #card-2 {
+        z-index: 3;
+        transform: translateY(-20px) scale(1.05);
+        border-color: rgba(255, 255, 255, 0.3);
+        box-shadow: 0 0 50px rgba(123, 44, 191, 0.3);
+      }
+      #card-3 {
+        z-index: 2;
+        transform: translateX(150px) rotate(10deg) scale(0.9);
+        opacity: 0.7;
+        background: linear-gradient(
+          145deg,
+          rgba(40, 40, 80, 0.6),
+          rgba(20, 20, 40, 0.4)
+        );
+      }
+
+      /* --- SECTION 2: WIDGETS (Image 1 Bottom) --- */
+      .widgets-section {
+        padding: 50px 10%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        margin-top: 100px; /* Spacing after cards land */
+        opacity: 0; /* Hidden initially */
+        transform: translateY(50px);
+        margin-top: 180px;
+      }
+
+      .widget {
+        background: var(--glass);
+        border: 1px solid var(--glass-border);
+        border-radius: 25px;
+        padding: 25px;
+        backdrop-filter: blur(10px);
+      }
+
+      .widget h3 {
+        font-size: 0.9rem;
+        color: var(--text-muted);
+        margin-bottom: 15px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+
+      /* Wind Widget */
+      .compass {
+        width: 100px;
+        height: 100px;
+        border: 2px solid var(--glass-border);
+        border-radius: 50%;
+        margin: 0 auto;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .compass-arrow {
+        font-size: 1.5rem;
+        transform: rotate(45deg);
+        color: #4cc9f0;
+      }
+
+      /* Sunrise Graph (CSS Curve) */
+      .sun-graph {
+        width: 100%;
+        height: 60px;
+        position: relative;
+        overflow: hidden;
+        margin-top: 10px;
+      }
+      .sun-curve {
+        width: 100%;
+        height: 100%;
+        border-top: 2px solid #f72585;
+        border-radius: 50% 50% 0 0;
+        position: absolute;
+        bottom: -50%;
+      }
+      .sun-dot {
+        width: 12px;
+        height: 12px;
+        background: #f72585;
+        border-radius: 50%;
+        position: absolute;
+        bottom: 45%;
+        left: 20%;
+        box-shadow: 0 0 10px #f72585;
+      }
+
+      /* Air Quality Bar */
+      .air-bar {
+        width: 100%;
+        height: 6px;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+        margin-top: 20px;
+        position: relative;
+      }
+      .air-fill {
+        width: 30%;
+        height: 100%;
+        background: linear-gradient(90deg, #4cc9f0, #4361ee);
+        border-radius: 10px;
+      }
+      .air-dot {
+        width: 14px;
+        height: 14px;
+        background: white;
+        border-radius: 50%;
+        position: absolute;
+        top: -4px;
+        left: 30%;
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+      }
+
+      /* --- SECTION 3: DETAILED DASHBOARD (Image 2) --- */
+      .dashboard-section {
+        min-height: 100vh;
+        padding: 100px 10%;
+        position: relative;
+      }
+
+      .dash-container {
+        background: rgba(0, 0, 0, 0.4);
+        border: 1px solid var(--glass-border);
+        border-radius: 40px;
+        padding: 60px;
+        backdrop-filter: blur(30px);
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 50px;
+      }
+
+      /* Left Side */
+      .dash-main {
+        position: relative;
+      }
+      .big-temp {
+        font-size: 8rem;
+        line-height: 1;
+        font-weight: 300;
+        letter-spacing: -4px;
+      }
+      .big-condition {
+        font-size: 2rem;
+        color: var(--text-muted);
+        margin-bottom: 40px;
+      }
+
+      /* The Custom Cloud/Lightning Icon */
+      .weather-art {
+        position: absolute;
+        top: 0;
+        right: 20px;
+        width: 200px;
+        height: 150px;
+      }
+      .art-cloud {
+        position: absolute;
+        top: 0;
+        right: 0;
+        color: #d1d5db;
+        font-size: 8rem;
+        filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.5));
+        z-index: 2;
+      }
+      .art-bolt {
+        position: absolute;
+        bottom: -20px;
+        right: 60px;
+        color: #fbbf24;
+        font-size: 5rem;
+        z-index: 1;
+        filter: drop-shadow(0 0 20px rgba(251, 191, 36, 0.6));
+        animation: pulseBolt 2s infinite;
+      }
+      @keyframes pulseBolt {
+        0%,
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 0.7;
+          transform: scale(0.9);
+        }
+      }
+
+      /* Hourly Graph */
+      .hourly-graph {
+        margin-top: 80px;
+        position: relative;
+      }
+
+      .graph-svg {
+        width: 100%;
+        height: 100px;
+        overflow: visible;
+      }
+      .graph-line {
+        fill: none;
+        stroke: rgba(255, 255, 255, 0.5);
+        stroke-width: 2;
+      }
+      .graph-fill {
+        fill: rgba(255, 255, 255, 0.05);
+      }
+      .graph-dot {
+        fill: #fbbf24;
+      }
+
+      .time-labels {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+        color: var(--text-muted);
+        font-size: 0.8rem;
+      }
+      .temp-labels {
+        display: flex;
+        justify-content: space-between;
+        position: absolute;
+        top: -30px;
+        width: 100%;
+        font-size: 1.2rem;
+      }
+
+      /* Right Side List */
+      .week-list {
+        background: rgba(255, 255, 255, 0.03);
+        border-radius: 30px;
+        padding: 30px;
+      }
+      .day-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      .day-row:last-child {
+        border: none;
+      }
+      .day-row i {
+        width: 30px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bg-glow">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <nav>
+      <div class="brand">NSS Weather</div>
+      <div class="menu-btn"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <div class="hero" id="hero-trigger">
+      <h1>Discover the weather in<br />every city you go</h1>
+
+      <div class="search-bar">
+        <i class="fas fa-search" style="color: #666"></i>
+        <input type="text" placeholder="Search for a city..." />
+      </div>
+      <a href="/dashboard/">
+        <button
+          style="
+            margin-top: 20px;
+            padding: 14px 24px;
+            font-size: 16px;
+            background: #7b2cbf;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+          "
+        >
+          Open Weather Analytics
+        </button>
+      </a>
+      <div class="cards-wrapper">
+        <div class="glass-card" id="card-1">
+          <i
+            class="fas fa-cloud-moon-rain card-icon"
+            style="color: #a2a8d3"
+          ></i>
+          <div style="text-align: center">
+            <div class="card-temp">18°</div>
+            <div class="card-city">London, UK</div>
+          </div>
+          <div class="card-footer">
+            <span>Mon</span>
+            <span>Rainy</span>
+          </div>
+        </div>
+
+        <div class="glass-card" id="card-2">
+          <i class="fas fa-cloud-sun card-icon" style="color: #fff"></i>
+          <div style="text-align: center">
+            <div class="card-temp">26°</div>
+            <div class="card-city">New York, USA</div>
+          </div>
+          <div class="card-footer">
+            <span>Fri</span>
+            <span>Cloudy</span>
+          </div>
+        </div>
+
+        <div class="glass-card" id="card-3">
+          <i class="fas fa-sun card-icon" style="color: #ffd60a"></i>
+          <div style="text-align: center">
+            <div class="card-temp">32°</div>
+            <div class="card-city">Mumbai, IN</div>
+          </div>
+          <div class="card-footer">
+            <span>Sat</span>
+            <span>Sunny</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="widgets-section" id="widgets">
+      <div class="widget">
+        <h3>Wind Status</h3>
+        <div class="compass">
+          <div class="compass-arrow"><i class="fas fa-location-arrow"></i></div>
+          <div style="position: absolute; font-size: 0.8rem; font-weight: 700">
+            9.7<br /><span style="font-size: 0.6rem; color: #888">km/h</span>
+          </div>
+        </div>
+        <div style="text-align: center; margin-top: 15px; font-size: 0.9rem">
+          North-West
+        </div>
+      </div>
+
+      <div class="widget">
+        <h3>Sunrise & Sunset</h3>
+        <div style="font-size: 2rem; font-weight: 500">5:28 AM</div>
+        <div class="sun-graph">
+          <div class="sun-curve"></div>
+          <div class="sun-dot"></div>
+        </div>
+        <div style="font-size: 0.8rem; color: #a2a8d3; margin-top: 5px">
+          Sunset: 7:25 PM
+        </div>
+      </div>
+
+      <div class="widget">
+        <h3>Air Quality</h3>
+        <div style="font-size: 1.2rem; margin-bottom: 10px">
+          3-Low Health Risk
+        </div>
+        <div class="air-bar">
+          <div class="air-fill"></div>
+          <div class="air-dot"></div>
+        </div>
+        <div
+          style="
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #a2a8d3;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <span>See more</span>
+          <i class="fas fa-chevron-right"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-section">
+      <div class="dash-container">
+        <div class="dash-main">
+          <div class="weather-art">
+            <i class="fas fa-cloud art-cloud"></i>
+            <i class="fas fa-bolt art-bolt"></i>
+          </div>
+
+          <div class="big-temp">16°</div>
+          <div class="big-condition">Storm with Rain</div>
+
+          <div style="display: flex; gap: 40px; margin-bottom: 40px">
+            <div><i class="fas fa-wind"></i> 2.4km/h</div>
+            <div><i class="fas fa-tint"></i> 70%</div>
+          </div>
+
+          <div class="hourly-graph">
+            <div class="temp-labels">
+              <span>9°</span><span>12°</span><span>8°</span><span>19°</span
+              ><span>25°</span><span>22°</span><span>18°</span><span>22°</span>
+            </div>
+            <svg
+              class="graph-svg"
+              viewBox="0 0 800 100"
+              preserveAspectRatio="none"
+            >
+              <path
+                class="graph-line"
+                d="M0,80 C100,80 100,60 200,70 C300,80 300,40 400,30 C500,20 500,60 600,50 C700,40 700,60 800,50"
+              />
+              <circle cx="200" cy="70" r="5" class="graph-dot" />
+            </svg>
+            <div class="time-labels">
+              <span>08:00</span><span>09:00</span><span>10:00</span
+              ><span>11:00</span><span>12:00</span><span>13:00</span
+              ><span>14:00</span><span>15:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-list">
+          <div class="day-row">
+            <div>
+              <div style="font-weight: 600">Friday</div>
+              <div style="font-size: 0.8rem; color: #aaa">Cloudy with Rain</div>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center">
+              <i class="fas fa-cloud-rain"></i> 18°
+            </div>
+          </div>
+          <div class="day-row">
+            <div>
+              <div style="font-weight: 600">Saturday</div>
+              <div style="font-size: 0.8rem; color: #aaa">Sunny</div>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center">
+              <i class="fas fa-sun"></i> 28°
+            </div>
+          </div>
+          <div class="day-row">
+            <div>
+              <div style="font-weight: 600">Sunday</div>
+              <div style="font-size: 0.8rem; color: #aaa">Storm</div>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center">
+              <i class="fas fa-bolt"></i> 22°
+            </div>
+          </div>
+          <div class="day-row">
+            <div>
+              <div style="font-weight: 600">Monday</div>
+              <div style="font-size: 0.8rem; color: #aaa">Rain</div>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center">
+              <i class="fas fa-cloud-showers-heavy"></i> 17°
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      gsap.registerPlugin(ScrollTrigger);
+
+      // --- ANIMATION TIMELINE ---
+
+      let tl = gsap.timeline({
+        scrollTrigger: {
+          trigger: ".hero",
+          start: "top top",
+          end: "bottom center", // The scroll duration
+          scrub: 1, // Smoothly tied to scroll bar
+          pin: false, // Don't pin, just animate as we scroll away
+        },
+      });
+
+      // 1. Separate the Cards
+      tl.to(
+        "#card-1",
+        { x: -350, rotation: 0, scale: 1, opacity: 1, duration: 2 },
+        "start",
+      )
+        .to(
+          "#card-3",
+          { x: 350, rotation: 0, scale: 1, opacity: 1, duration: 2 },
+          "start",
+        )
+        .to(
+          "#card-2",
+          {
+            scale: 1,
+            y: 0,
+            boxShadow: "0 20px 40px rgba(0,0,0,0.3)",
+            duration: 2,
+          },
+          "start",
+        );
+
+      // 2. Reveal Widgets underneath
+      gsap.to(".widgets-section", {
+        opacity: 1,
+        y: 0,
+        duration: 1,
+        scrollTrigger: {
+          trigger: ".widgets-section",
+          start: "top 80%",
+          end: "top 50%",
+          scrub: 1,
+        },
+      });
+
+      // 3. Animate Dashboard Elements on entry
+      gsap.from(".dash-container", {
+        y: 100,
+        opacity: 0,
+        duration: 1.5,
+        ease: "power3.out",
+        scrollTrigger: {
+          trigger: ".dashboard-section",
+          start: "top 70%",
+        },
+      });
+    </script>
+    <script>
+      document.addEventListener("click", async function (e) {
+        if (e.target && e.target.id === "pay-btn") {
+          const res = await fetch("/create-order", {
+            method: "POST",
+          });
+
+          const order = await res.json();
+
+          const options = {
+            key: "rzp_test_SScqDRWAH5614T",
+            amount: order.amount,
+            currency: "INR",
+            order_id: order.id,
+
+            handler: async function (response) {
+              const verify = await fetch("/verify-payment", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  ...response,
+                  email: localStorage.getItem("email"),
+                }),
+              });
+
+              const result = await verify.json();
+
+              if (result.status === "success") {
+                window.location.reload();
+              }
+            },
+          };
+
+          const rzp = new Razorpay(options);
+          rzp.open();
+        }
+      });
+    </script>
+  </body>
+</html>
+landingPage.html Displaying landingPage.html.

@@ -1,0 +1,721 @@
+City,Month,Disaster,Value,Unit,Threshold,Above/Below,Severity,Scale,Year
+New York City,2028-01,Heatwave,8.6,°C,32.0,Below,Low,3,2028
+New York City,2028-02,Heatwave,9.47,°C,32.0,Below,Low,3,2028
+New York City,2028-03,Heatwave,16.52,°C,32.0,Below,Medium,4,2028
+New York City,2028-04,Heatwave,18.23,°C,32.0,Below,Medium,5,2028
+New York City,2028-05,Heatwave,23.27,°C,32.0,Below,High,6,2028
+New York City,2028-06,Heatwave,29.62,°C,32.0,Below,High,7,2028
+New York City,2028-07,Heatwave,29.63,°C,32.0,Below,High,7,2028
+New York City,2028-08,Heatwave,30.14,°C,32.0,Below,High,7,2028
+New York City,2028-09,Heatwave,29.05,°C,32.0,Below,High,7,2028
+New York City,2028-10,Heatwave,19.35,°C,32.0,Below,Medium,5,2028
+New York City,2028-11,Heatwave,13.1,°C,32.0,Below,Medium,4,2028
+New York City,2028-12,Heatwave,8.6,°C,32.0,Below,Low,3,2028
+New York City,2028-01,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-01,Flood,0.0,mm,50.0,Below,Low,1,2028
+New York City,2028-02,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+New York City,2028-03,Drought,0.02,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-03,Flood,0.02,mm,50.0,Below,Low,1,2028
+New York City,2028-04,Drought,0.01,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-04,Flood,0.01,mm,50.0,Below,Low,1,2028
+New York City,2028-05,Drought,0.02,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-05,Flood,0.02,mm,50.0,Below,Low,1,2028
+New York City,2028-06,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+New York City,2028-07,Drought,0.01,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-07,Flood,0.01,mm,50.0,Below,Low,1,2028
+New York City,2028-08,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+New York City,2028-09,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+New York City,2028-10,Drought,0.1,mm,0.0621003741262693,Above,Low,1,2028
+New York City,2028-10,Flood,0.1,mm,50.0,Below,Low,1,2028
+New York City,2028-11,Drought,1.46,mm,0.0621003741262693,Above,Medium,3,2028
+New York City,2028-11,Flood,1.46,mm,50.0,Below,Medium,3,2028
+New York City,2028-12,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2028
+New York City,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+New York City,2028-01,Hurricane,1010.49,hPa,1011.0,Below,Medium,5,2028
+New York City,2028-02,Hurricane,1023.99,hPa,1011.0,Above,Very High,8,2028
+New York City,2028-03,Hurricane,1015.86,hPa,1011.0,Above,High,6,2028
+New York City,2028-04,Hurricane,1012.05,hPa,1011.0,Above,High,6,2028
+New York City,2028-05,Hurricane,1015.39,hPa,1011.0,Above,High,6,2028
+New York City,2028-06,Hurricane,1014.15,hPa,1011.0,Above,High,6,2028
+New York City,2028-07,Hurricane,1012.16,hPa,1011.0,Above,High,6,2028
+New York City,2028-08,Hurricane,1017.65,hPa,1011.0,Above,High,7,2028
+New York City,2028-09,Hurricane,1019.6,hPa,1011.0,Above,High,7,2028
+New York City,2028-10,Hurricane,1023.3,hPa,1011.0,Above,Very High,8,2028
+New York City,2028-11,Hurricane,1013.68,hPa,1011.0,Above,High,6,2028
+New York City,2028-12,Hurricane,1012.01,hPa,1011.0,Above,High,6,2028
+New York City,2028-01,Windstorm,8.79,m/s,11.0,Below,Medium,4,2028
+New York City,2028-02,Windstorm,12.92,m/s,11.0,Above,High,6,2028
+New York City,2028-03,Windstorm,10.82,m/s,11.0,Below,Medium,5,2028
+New York City,2028-04,Windstorm,7.25,m/s,11.0,Below,Medium,4,2028
+New York City,2028-05,Windstorm,8.41,m/s,11.0,Below,Medium,4,2028
+New York City,2028-06,Windstorm,8.53,m/s,11.0,Below,Medium,4,2028
+New York City,2028-07,Windstorm,7.1,m/s,11.0,Below,Medium,4,2028
+New York City,2028-08,Windstorm,7.07,m/s,11.0,Below,Medium,4,2028
+New York City,2028-09,Windstorm,5.01,m/s,11.0,Below,Low,3,2028
+New York City,2028-10,Windstorm,10.83,m/s,11.0,Below,Medium,5,2028
+New York City,2028-11,Windstorm,12.53,m/s,11.0,Above,High,6,2028
+New York City,2028-12,Windstorm,7.86,m/s,11.0,Below,Medium,4,2028
+San Francisco Bay Area,2028-01,Heatwave,13.08,°C,32.0,Below,Medium,4,2028
+San Francisco Bay Area,2028-02,Heatwave,13.76,°C,32.0,Below,Medium,4,2028
+San Francisco Bay Area,2028-03,Heatwave,17.42,°C,32.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-04,Heatwave,19.75,°C,32.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-05,Heatwave,23.11,°C,32.0,Below,High,6,2028
+San Francisco Bay Area,2028-06,Heatwave,26.22,°C,32.0,Below,High,6,2028
+San Francisco Bay Area,2028-07,Heatwave,26.57,°C,32.0,Below,High,6,2028
+San Francisco Bay Area,2028-08,Heatwave,28.06,°C,32.0,Below,High,7,2028
+San Francisco Bay Area,2028-09,Heatwave,26.18,°C,32.0,Below,High,6,2028
+San Francisco Bay Area,2028-10,Heatwave,21.34,°C,32.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-11,Heatwave,17.18,°C,32.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-12,Heatwave,12.72,°C,32.0,Below,Medium,4,2028
+San Francisco Bay Area,2028-01,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-01,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-02,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-03,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-04,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-04,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-05,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-06,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-07,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-08,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-09,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-10,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-11,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-11,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-12,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2028
+San Francisco Bay Area,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+San Francisco Bay Area,2028-01,Tornado,1013.77,hPa,1011.0,Above,High,6,2028
+San Francisco Bay Area,2028-02,Tornado,1023.15,hPa,1011.0,Above,Very High,8,2028
+San Francisco Bay Area,2028-03,Tornado,1018.03,hPa,1011.0,Above,High,7,2028
+San Francisco Bay Area,2028-04,Tornado,1015.34,hPa,1011.0,Above,High,6,2028
+San Francisco Bay Area,2028-05,Tornado,1013.81,hPa,1011.0,Above,High,6,2028
+San Francisco Bay Area,2028-06,Tornado,1013.88,hPa,1011.0,Above,High,6,2028
+San Francisco Bay Area,2028-07,Tornado,1013.5,hPa,1011.0,Above,High,6,2028
+San Francisco Bay Area,2028-08,Tornado,1017.6,hPa,1011.0,Above,High,7,2028
+San Francisco Bay Area,2028-09,Tornado,1019.06,hPa,1011.0,Above,High,7,2028
+San Francisco Bay Area,2028-10,Tornado,1019.05,hPa,1011.0,Above,High,7,2028
+San Francisco Bay Area,2028-11,Tornado,1014.46,hPa,1011.0,Above,High,6,2028
+San Francisco Bay Area,2028-12,Tornado,1018.12,hPa,1011.0,Above,High,7,2028
+San Francisco Bay Area,2028-01,Windstorm,6.4,m/s,11.0,Below,Medium,3,2028
+San Francisco Bay Area,2028-02,Windstorm,11.53,m/s,11.0,Above,High,6,2028
+San Francisco Bay Area,2028-03,Windstorm,9.55,m/s,11.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-04,Windstorm,4.14,m/s,11.0,Below,Low,2,2028
+San Francisco Bay Area,2028-05,Windstorm,3.37,m/s,11.0,Below,Low,2,2028
+San Francisco Bay Area,2028-06,Windstorm,8.33,m/s,11.0,Below,Medium,4,2028
+San Francisco Bay Area,2028-07,Windstorm,3.96,m/s,11.0,Below,Low,2,2028
+San Francisco Bay Area,2028-08,Windstorm,3.56,m/s,11.0,Below,Low,2,2028
+San Francisco Bay Area,2028-09,Windstorm,3.97,m/s,11.0,Below,Low,2,2028
+San Francisco Bay Area,2028-10,Windstorm,10.31,m/s,11.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-11,Windstorm,9.58,m/s,11.0,Below,Medium,5,2028
+San Francisco Bay Area,2028-12,Windstorm,9.55,m/s,11.0,Below,Medium,5,2028
+Los Angeles,2028-01,Heatwave,14.48,°C,32.0,Below,Medium,4,2028
+Los Angeles,2028-02,Heatwave,15.46,°C,32.0,Below,Medium,4,2028
+Los Angeles,2028-03,Heatwave,20.91,°C,32.0,Below,Medium,5,2028
+Los Angeles,2028-04,Heatwave,25.46,°C,32.0,Below,High,6,2028
+Los Angeles,2028-05,Heatwave,28.51,°C,32.0,Below,High,7,2028
+Los Angeles,2028-06,Heatwave,35.53,°C,32.0,Above,Very High,8,2028
+Los Angeles,2028-07,Heatwave,35.56,°C,32.0,Above,Very High,8,2028
+Los Angeles,2028-08,Heatwave,39.03,°C,32.0,Above,Very High,9,2028
+Los Angeles,2028-09,Heatwave,34.25,°C,32.0,Above,Very High,8,2028
+Los Angeles,2028-10,Heatwave,20.76,°C,32.0,Below,Medium,5,2028
+Los Angeles,2028-11,Heatwave,16.18,°C,32.0,Below,Medium,4,2028
+Los Angeles,2028-12,Heatwave,7.02,°C,32.0,Below,Low,3,2028
+Los Angeles,2028-01,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-01,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-02,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-03,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-04,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-04,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-05,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-06,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-07,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-08,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-09,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-10,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-11,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-11,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-12,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2028
+Los Angeles,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Los Angeles,2028-01,Tornado,1018.22,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-02,Tornado,1019.78,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-03,Tornado,1019.79,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-04,Tornado,1015.72,hPa,1011.0,Above,High,6,2028
+Los Angeles,2028-05,Tornado,1009.63,hPa,1011.0,Below,Medium,5,2028
+Los Angeles,2028-06,Tornado,1013.71,hPa,1011.0,Above,High,6,2028
+Los Angeles,2028-07,Tornado,1012.7,hPa,1011.0,Above,High,6,2028
+Los Angeles,2028-08,Tornado,1016.94,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-09,Tornado,1018.43,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-10,Tornado,1018.47,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-11,Tornado,1017.67,hPa,1011.0,Above,High,7,2028
+Los Angeles,2028-12,Tornado,1022.15,hPa,1011.0,Above,High,8,2028
+Los Angeles,2028-01,Windstorm,3.63,m/s,11.0,Below,Low,2,2028
+Los Angeles,2028-02,Windstorm,7.31,m/s,11.0,Below,Medium,4,2028
+Los Angeles,2028-03,Windstorm,15.48,m/s,11.0,Above,High,7,2028
+Los Angeles,2028-04,Windstorm,6.78,m/s,11.0,Below,Medium,3,2028
+Los Angeles,2028-05,Windstorm,4.59,m/s,11.0,Below,Low,3,2028
+Los Angeles,2028-06,Windstorm,6.1,m/s,11.0,Below,Low,3,2028
+Los Angeles,2028-07,Windstorm,4.63,m/s,11.0,Below,Low,3,2028
+Los Angeles,2028-08,Windstorm,4.19,m/s,11.0,Below,Low,2,2028
+Los Angeles,2028-09,Windstorm,5.6,m/s,11.0,Below,Low,3,2028
+Los Angeles,2028-10,Windstorm,12.82,m/s,11.0,Above,High,6,2028
+Los Angeles,2028-11,Windstorm,9.14,m/s,11.0,Below,Medium,5,2028
+Los Angeles,2028-12,Windstorm,12.84,m/s,11.0,Above,High,6,2028
+Chicago,2028-01,Heatwave,13.2,°C,32.0,Below,Medium,4,2028
+Chicago,2028-02,Heatwave,12.16,°C,32.0,Below,Medium,4,2028
+Chicago,2028-03,Heatwave,22.25,°C,32.0,Below,High,6,2028
+Chicago,2028-04,Heatwave,14.29,°C,32.0,Below,Medium,4,2028
+Chicago,2028-05,Heatwave,24.35,°C,32.0,Below,High,6,2028
+Chicago,2028-06,Heatwave,33.04,°C,32.0,Above,High,8,2028
+Chicago,2028-07,Heatwave,38.12,°C,32.0,Above,Very High,9,2028
+Chicago,2028-08,Heatwave,36.36,°C,32.0,Above,Very High,8,2028
+Chicago,2028-09,Heatwave,26.05,°C,32.0,Below,High,6,2028
+Chicago,2028-10,Heatwave,22.32,°C,32.0,Below,High,6,2028
+Chicago,2028-11,Heatwave,13.64,°C,32.0,Below,Medium,4,2028
+Chicago,2028-12,Heatwave,12.48,°C,32.0,Below,Medium,4,2028
+Chicago,2028-01,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-01,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-02,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-03,Drought,0.02,mm,0.0115479307937854,Above,Low,1,2028
+Chicago,2028-03,Flood,0.02,mm,50.0,Below,Low,1,2028
+Chicago,2028-04,Drought,0.14,mm,0.0115479307937854,Above,Low,1,2028
+Chicago,2028-04,Flood,0.14,mm,50.0,Below,Low,1,2028
+Chicago,2028-05,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-06,Drought,0.49,mm,0.0115479307937854,Above,Low,2,2028
+Chicago,2028-06,Flood,0.49,mm,50.0,Below,Low,2,2028
+Chicago,2028-07,Drought,0.16,mm,0.0115479307937854,Above,Low,1,2028
+Chicago,2028-07,Flood,0.16,mm,50.0,Below,Low,1,2028
+Chicago,2028-08,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-09,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-10,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-11,Drought,0.02,mm,0.0115479307937854,Above,Low,1,2028
+Chicago,2028-11,Flood,0.02,mm,50.0,Below,Low,1,2028
+Chicago,2028-12,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2028
+Chicago,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Chicago,2028-01,Hurricane,1008.79,hPa,1011.0,Below,Medium,5,2028
+Chicago,2028-02,Hurricane,1018.48,hPa,1011.0,Above,High,7,2028
+Chicago,2028-03,Hurricane,1014.27,hPa,1011.0,Above,High,6,2028
+Chicago,2028-04,Hurricane,1013.78,hPa,1011.0,Above,High,6,2028
+Chicago,2028-05,Hurricane,1012.95,hPa,1011.0,Above,High,6,2028
+Chicago,2028-06,Hurricane,1012.78,hPa,1011.0,Above,High,6,2028
+Chicago,2028-07,Hurricane,1013.6,hPa,1011.0,Above,High,6,2028
+Chicago,2028-08,Hurricane,1017.17,hPa,1011.0,Above,High,7,2028
+Chicago,2028-09,Hurricane,1017.9,hPa,1011.0,Above,High,7,2028
+Chicago,2028-10,Hurricane,1018.42,hPa,1011.0,Above,High,7,2028
+Chicago,2028-11,Hurricane,1009.98,hPa,1011.0,Below,Medium,5,2028
+Chicago,2028-12,Hurricane,1008.8,hPa,1011.0,Below,Medium,5,2028
+Chicago,2028-01,Windstorm,2.89,m/s,11.0,Below,Low,2,2028
+Chicago,2028-02,Windstorm,5.0,m/s,11.0,Below,Low,3,2028
+Chicago,2028-03,Windstorm,8.69,m/s,11.0,Below,Medium,4,2028
+Chicago,2028-04,Windstorm,9.35,m/s,11.0,Below,Medium,5,2028
+Chicago,2028-05,Windstorm,6.7,m/s,11.0,Below,Medium,3,2028
+Chicago,2028-06,Windstorm,5.91,m/s,11.0,Below,Low,3,2028
+Chicago,2028-07,Windstorm,3.7,m/s,11.0,Below,Low,2,2028
+Chicago,2028-08,Windstorm,5.25,m/s,11.0,Below,Low,3,2028
+Chicago,2028-09,Windstorm,5.19,m/s,11.0,Below,Low,3,2028
+Chicago,2028-10,Windstorm,8.86,m/s,11.0,Below,Medium,4,2028
+Chicago,2028-11,Windstorm,9.86,m/s,11.0,Below,Medium,5,2028
+Chicago,2028-12,Windstorm,6.46,m/s,11.0,Below,Medium,3,2028
+Houston,2028-01,Heatwave,24.16,°C,32.0,Below,High,6,2028
+Houston,2028-02,Heatwave,25.18,°C,32.0,Below,High,6,2028
+Houston,2028-03,Heatwave,29.81,°C,32.0,Below,High,7,2028
+Houston,2028-04,Heatwave,34.74,°C,32.0,Above,Very High,8,2028
+Houston,2028-05,Heatwave,36.42,°C,32.0,Above,Very High,8,2028
+Houston,2028-06,Heatwave,40.83,°C,32.0,Above,Very High,9,2028
+Houston,2028-07,Heatwave,44.88,°C,32.0,Above,Very High,10,2028
+Houston,2028-08,Heatwave,43.27,°C,32.0,Above,Very High,10,2028
+Houston,2028-09,Heatwave,38.83,°C,32.0,Above,Very High,9,2028
+Houston,2028-10,Heatwave,31.29,°C,32.0,Below,High,7,2028
+Houston,2028-11,Heatwave,25.51,°C,32.0,Below,High,6,2028
+Houston,2028-12,Heatwave,12.57,°C,32.0,Below,Medium,4,2028
+Houston,2028-01,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-01,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-02,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-03,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-04,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-04,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-05,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-06,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-07,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-08,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-09,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-10,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-11,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-11,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-12,Drought,0.0,mm,0.0,Above,Low,1,2028
+Houston,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Houston,2028-01,Tornado,1021.08,hPa,1011.0,Above,High,7,2028
+Houston,2028-02,Tornado,1015.45,hPa,1011.0,Above,High,6,2028
+Houston,2028-03,Tornado,1015.88,hPa,1011.0,Above,High,6,2028
+Houston,2028-04,Tornado,1009.64,hPa,1011.0,Below,Medium,5,2028
+Houston,2028-05,Tornado,1009.75,hPa,1011.0,Below,Medium,5,2028
+Houston,2028-06,Tornado,1011.14,hPa,1011.0,Above,High,6,2028
+Houston,2028-07,Tornado,1011.82,hPa,1011.0,Above,High,6,2028
+Houston,2028-08,Tornado,1013.51,hPa,1011.0,Above,High,6,2028
+Houston,2028-09,Tornado,1015.37,hPa,1011.0,Above,High,6,2028
+Houston,2028-10,Tornado,1017.06,hPa,1011.0,Above,High,7,2028
+Houston,2028-11,Tornado,1012.73,hPa,1011.0,Above,High,6,2028
+Houston,2028-12,Tornado,1019.43,hPa,1011.0,Above,High,7,2028
+Houston,2028-01,Windstorm,9.72,m/s,11.0,Below,Medium,5,2028
+Houston,2028-02,Windstorm,10.73,m/s,11.0,Below,Medium,5,2028
+Houston,2028-03,Windstorm,10.99,m/s,11.0,Below,Medium,5,2028
+Houston,2028-04,Windstorm,11.37,m/s,11.0,Above,Medium,5,2028
+Houston,2028-05,Windstorm,10.7,m/s,11.0,Below,Medium,5,2028
+Houston,2028-06,Windstorm,8.95,m/s,11.0,Below,Medium,4,2028
+Houston,2028-07,Windstorm,7.59,m/s,11.0,Below,Medium,4,2028
+Houston,2028-08,Windstorm,10.62,m/s,11.0,Below,Medium,5,2028
+Houston,2028-09,Windstorm,9.7,m/s,11.0,Below,Medium,5,2028
+Houston,2028-10,Windstorm,4.55,m/s,11.0,Below,Low,3,2028
+Houston,2028-11,Windstorm,5.1,m/s,11.0,Below,Low,3,2028
+Houston,2028-12,Windstorm,3.46,m/s,11.0,Below,Low,2,2028
+London,2028-01,Heatwave,12.76,°C,32.0,Below,Medium,4,2028
+London,2028-02,Heatwave,12.45,°C,32.0,Below,Medium,4,2028
+London,2028-03,Heatwave,12.76,°C,32.0,Below,Medium,4,2028
+London,2028-04,Heatwave,12.62,°C,32.0,Below,Medium,4,2028
+London,2028-05,Heatwave,16.8,°C,32.0,Below,Medium,4,2028
+London,2028-06,Heatwave,18.55,°C,32.0,Below,Medium,5,2028
+London,2028-07,Heatwave,24.01,°C,32.0,Below,High,6,2028
+London,2028-08,Heatwave,28.42,°C,32.0,Below,High,7,2028
+London,2028-09,Heatwave,18.84,°C,32.0,Below,Medium,5,2028
+London,2028-10,Heatwave,16.45,°C,32.0,Below,Medium,4,2028
+London,2028-11,Heatwave,12.76,°C,32.0,Below,Medium,4,2028
+London,2028-12,Heatwave,10.74,°C,32.0,Below,Low,3,2028
+London,2028-01,Drought,0.06,mm,0.0118871893843536,Above,Low,1,2028
+London,2028-01,Flood,0.06,mm,50.0,Below,Low,1,2028
+London,2028-02,Drought,0.06,mm,0.0118871893843536,Above,Low,1,2028
+London,2028-02,Flood,0.06,mm,50.0,Below,Low,1,2028
+London,2028-03,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2028
+London,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+London,2028-04,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2028
+London,2028-04,Flood,0.0,mm,50.0,Below,Low,1,2028
+London,2028-05,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2028
+London,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+London,2028-06,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2028
+London,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+London,2028-07,Drought,0.01,mm,0.0118871893843536,Above,Low,1,2028
+London,2028-07,Flood,0.01,mm,50.0,Below,Low,1,2028
+London,2028-08,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2028
+London,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+London,2028-09,Drought,0.1,mm,0.0118871893843536,Above,Low,1,2028
+London,2028-09,Flood,0.1,mm,50.0,Below,Low,1,2028
+London,2028-10,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2028
+London,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+London,2028-11,Drought,0.55,mm,0.0118871893843536,Above,Low,2,2028
+London,2028-11,Flood,0.55,mm,50.0,Below,Low,2,2028
+London,2028-12,Drought,0.02,mm,0.0118871893843536,Above,Low,1,2028
+London,2028-12,Flood,0.02,mm,50.0,Below,Low,1,2028
+London,2028-01,Hurricane,993.98,hPa,1011.0,Below,Low,2,2028
+London,2028-02,Hurricane,1012.94,hPa,1011.0,Above,High,6,2028
+London,2028-03,Hurricane,1006.24,hPa,1011.0,Below,Medium,5,2028
+London,2028-04,Hurricane,1014.46,hPa,1011.0,Above,High,6,2028
+London,2028-05,Hurricane,1021.68,hPa,1011.0,Above,High,8,2028
+London,2028-06,Hurricane,1022.74,hPa,1011.0,Above,Very High,8,2028
+London,2028-07,Hurricane,1025.72,hPa,1011.0,Above,Very High,8,2028
+London,2028-08,Hurricane,1025.53,hPa,1011.0,Above,Very High,8,2028
+London,2028-09,Hurricane,1018.79,hPa,1011.0,Above,High,7,2028
+London,2028-10,Hurricane,1014.62,hPa,1011.0,Above,High,6,2028
+London,2028-11,Hurricane,999.38,hPa,1011.0,Below,Medium,3,2028
+London,2028-12,Hurricane,1001.8,hPa,1011.0,Below,Medium,4,2028
+London,2028-01,Windstorm,11.03,m/s,11.0,Above,Medium,5,2028
+London,2028-02,Windstorm,14.42,m/s,11.0,Above,High,7,2028
+London,2028-03,Windstorm,8.97,m/s,11.0,Below,Medium,4,2028
+London,2028-04,Windstorm,7.38,m/s,11.0,Below,Medium,4,2028
+London,2028-05,Windstorm,4.47,m/s,11.0,Below,Low,2,2028
+London,2028-06,Windstorm,4.39,m/s,11.0,Below,Low,2,2028
+London,2028-07,Windstorm,3.87,m/s,11.0,Below,Low,2,2028
+London,2028-08,Windstorm,5.51,m/s,11.0,Below,Low,3,2028
+London,2028-09,Windstorm,7.71,m/s,11.0,Below,Medium,4,2028
+London,2028-10,Windstorm,9.08,m/s,11.0,Below,Medium,4,2028
+London,2028-11,Windstorm,11.46,m/s,11.0,Above,High,6,2028
+London,2028-12,Windstorm,19.86,m/s,11.0,Above,Very High,9,2028
+Vancouver,2028-01,Heatwave,14.08,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-02,Heatwave,13.24,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-03,Heatwave,14.83,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-04,Heatwave,13.99,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-05,Heatwave,16.81,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-06,Heatwave,18.84,°C,32.0,Below,Medium,5,2028
+Vancouver,2028-07,Heatwave,26.4,°C,32.0,Below,High,6,2028
+Vancouver,2028-08,Heatwave,28.52,°C,32.0,Below,High,7,2028
+Vancouver,2028-09,Heatwave,17.56,°C,32.0,Below,Medium,5,2028
+Vancouver,2028-10,Heatwave,15.68,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-11,Heatwave,13.99,°C,32.0,Below,Medium,4,2028
+Vancouver,2028-12,Heatwave,9.93,°C,32.0,Below,Low,3,2028
+Vancouver,2028-01,Drought,0.04,mm,0.017498252703758,Above,Low,1,2028
+Vancouver,2028-01,Flood,0.04,mm,50.0,Below,Low,1,2028
+Vancouver,2028-02,Drought,0.01,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-02,Flood,0.01,mm,50.0,Below,Low,1,2028
+Vancouver,2028-03,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-04,Drought,0.05,mm,0.017498252703758,Above,Low,1,2028
+Vancouver,2028-04,Flood,0.05,mm,50.0,Below,Low,1,2028
+Vancouver,2028-05,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-06,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-07,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-08,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-09,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-10,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-11,Drought,0.11,mm,0.017498252703758,Above,Low,1,2028
+Vancouver,2028-11,Flood,0.11,mm,50.0,Below,Low,1,2028
+Vancouver,2028-12,Drought,0.0,mm,0.017498252703758,Below,Low,1,2028
+Vancouver,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Vancouver,2028-01,Hurricane,995.46,hPa,1011.0,Below,Low,3,2028
+Vancouver,2028-02,Hurricane,1018.81,hPa,1011.0,Above,High,7,2028
+Vancouver,2028-03,Hurricane,1012.52,hPa,1011.0,Above,High,6,2028
+Vancouver,2028-04,Hurricane,1018.41,hPa,1011.0,Above,High,7,2028
+Vancouver,2028-05,Hurricane,1022.15,hPa,1011.0,Above,High,8,2028
+Vancouver,2028-06,Hurricane,1022.04,hPa,1011.0,Above,High,8,2028
+Vancouver,2028-07,Hurricane,1025.22,hPa,1011.0,Above,Very High,8,2028
+Vancouver,2028-08,Hurricane,1023.19,hPa,1011.0,Above,Very High,8,2028
+Vancouver,2028-09,Hurricane,1018.36,hPa,1011.0,Above,High,7,2028
+Vancouver,2028-10,Hurricane,1012.0,hPa,1011.0,Above,High,6,2028
+Vancouver,2028-11,Hurricane,1006.32,hPa,1011.0,Below,Medium,5,2028
+Vancouver,2028-12,Hurricane,1007.21,hPa,1011.0,Below,Medium,5,2028
+Vancouver,2028-01,Windstorm,9.23,m/s,11.0,Below,Medium,5,2028
+Vancouver,2028-02,Windstorm,10.47,m/s,11.0,Below,Medium,5,2028
+Vancouver,2028-03,Windstorm,7.27,m/s,11.0,Below,Medium,4,2028
+Vancouver,2028-04,Windstorm,9.91,m/s,11.0,Below,Medium,5,2028
+Vancouver,2028-05,Windstorm,6.3,m/s,11.0,Below,Medium,3,2028
+Vancouver,2028-06,Windstorm,5.61,m/s,11.0,Below,Low,3,2028
+Vancouver,2028-07,Windstorm,2.96,m/s,11.0,Below,Low,2,2028
+Vancouver,2028-08,Windstorm,7.21,m/s,11.0,Below,Medium,4,2028
+Vancouver,2028-09,Windstorm,7.99,m/s,11.0,Below,Medium,4,2028
+Vancouver,2028-10,Windstorm,10.31,m/s,11.0,Below,Medium,5,2028
+Vancouver,2028-11,Windstorm,12.42,m/s,11.0,Above,High,6,2028
+Vancouver,2028-12,Windstorm,13.2,m/s,11.0,Above,High,6,2028
+Toronto,2028-01,Heatwave,10.43,°C,32.0,Below,Low,3,2028
+Toronto,2028-02,Heatwave,9.11,°C,32.0,Below,Low,3,2028
+Toronto,2028-03,Heatwave,19.98,°C,32.0,Below,Medium,5,2028
+Toronto,2028-04,Heatwave,17.09,°C,32.0,Below,Medium,5,2028
+Toronto,2028-05,Heatwave,21.15,°C,32.0,Below,Medium,5,2028
+Toronto,2028-06,Heatwave,24.49,°C,32.0,Below,High,6,2028
+Toronto,2028-07,Heatwave,38.47,°C,32.0,Above,Very High,9,2028
+Toronto,2028-08,Heatwave,33.62,°C,32.0,Above,Very High,8,2028
+Toronto,2028-09,Heatwave,21.15,°C,32.0,Below,Medium,5,2028
+Toronto,2028-10,Heatwave,20.25,°C,32.0,Below,Medium,5,2028
+Toronto,2028-11,Heatwave,13.56,°C,32.0,Below,Medium,4,2028
+Toronto,2028-12,Heatwave,9.34,°C,32.0,Below,Low,3,2028
+Toronto,2028-01,Drought,0.05,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-01,Flood,0.05,mm,50.0,Below,Low,1,2028
+Toronto,2028-02,Drought,0.01,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-02,Flood,0.01,mm,50.0,Below,Low,1,2028
+Toronto,2028-03,Drought,0.25,mm,0.0492117484755135,Above,Low,1,2028
+Toronto,2028-03,Flood,0.25,mm,50.0,Below,Low,1,2028
+Toronto,2028-04,Drought,1.01,mm,0.0492117484755135,Above,Low,3,2028
+Toronto,2028-04,Flood,1.01,mm,50.0,Below,Low,3,2028
+Toronto,2028-05,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toronto,2028-06,Drought,1.19,mm,0.0492117484755135,Above,Low,3,2028
+Toronto,2028-06,Flood,1.19,mm,50.0,Below,Low,3,2028
+Toronto,2028-07,Drought,1.04,mm,0.0492117484755135,Above,Low,3,2028
+Toronto,2028-07,Flood,1.04,mm,50.0,Below,Low,3,2028
+Toronto,2028-08,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toronto,2028-09,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toronto,2028-10,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toronto,2028-11,Drought,0.27,mm,0.0492117484755135,Above,Low,1,2028
+Toronto,2028-11,Flood,0.27,mm,50.0,Below,Low,1,2028
+Toronto,2028-12,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2028
+Toronto,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toronto,2028-01,Hurricane,1007.93,hPa,1011.0,Below,Medium,5,2028
+Toronto,2028-02,Hurricane,1022.55,hPa,1011.0,Above,Very High,8,2028
+Toronto,2028-03,Hurricane,1017.56,hPa,1011.0,Above,High,7,2028
+Toronto,2028-04,Hurricane,1016.9,hPa,1011.0,Above,High,7,2028
+Toronto,2028-05,Hurricane,1015.97,hPa,1011.0,Above,High,7,2028
+Toronto,2028-06,Hurricane,1015.87,hPa,1011.0,Above,High,6,2028
+Toronto,2028-07,Hurricane,1016.5,hPa,1011.0,Above,High,7,2028
+Toronto,2028-08,Hurricane,1021.62,hPa,1011.0,Above,High,8,2028
+Toronto,2028-09,Hurricane,1022.08,hPa,1011.0,Above,High,8,2028
+Toronto,2028-10,Hurricane,1022.4,hPa,1011.0,Above,High,8,2028
+Toronto,2028-11,Hurricane,1009.23,hPa,1011.0,Below,Medium,5,2028
+Toronto,2028-12,Hurricane,1007.99,hPa,1011.0,Below,Medium,5,2028
+Toronto,2028-01,Windstorm,3.08,m/s,11.0,Below,Low,2,2028
+Toronto,2028-02,Windstorm,6.02,m/s,11.0,Below,Low,3,2028
+Toronto,2028-03,Windstorm,8.01,m/s,11.0,Below,Medium,4,2028
+Toronto,2028-04,Windstorm,9.28,m/s,11.0,Below,Medium,5,2028
+Toronto,2028-05,Windstorm,7.09,m/s,11.0,Below,Medium,4,2028
+Toronto,2028-06,Windstorm,3.17,m/s,11.0,Below,Low,2,2028
+Toronto,2028-07,Windstorm,3.74,m/s,11.0,Below,Low,2,2028
+Toronto,2028-08,Windstorm,4.85,m/s,11.0,Below,Low,3,2028
+Toronto,2028-09,Windstorm,4.97,m/s,11.0,Below,Low,3,2028
+Toronto,2028-10,Windstorm,10.52,m/s,11.0,Below,Medium,5,2028
+Toronto,2028-11,Windstorm,9.62,m/s,11.0,Below,Medium,5,2028
+Toronto,2028-12,Windstorm,8.23,m/s,11.0,Below,Medium,4,2028
+Tijuana,2028-01,Heatwave,22.19,°C,32.0,Below,High,6,2028
+Tijuana,2028-02,Heatwave,22.63,°C,32.0,Below,High,6,2028
+Tijuana,2028-03,Heatwave,23.51,°C,32.0,Below,High,6,2028
+Tijuana,2028-04,Heatwave,31.31,°C,32.0,Below,High,7,2028
+Tijuana,2028-05,Heatwave,32.89,°C,32.0,Above,High,8,2028
+Tijuana,2028-06,Heatwave,37.95,°C,32.0,Above,Very High,9,2028
+Tijuana,2028-07,Heatwave,40.55,°C,32.0,Above,Very High,9,2028
+Tijuana,2028-08,Heatwave,40.3,°C,32.0,Above,Very High,9,2028
+Tijuana,2028-09,Heatwave,37.6,°C,32.0,Above,Very High,9,2028
+Tijuana,2028-10,Heatwave,23.58,°C,32.0,Below,High,6,2028
+Tijuana,2028-11,Heatwave,22.7,°C,32.0,Below,High,6,2028
+Tijuana,2028-12,Heatwave,12.6,°C,32.0,Below,Medium,4,2028
+Tijuana,2028-01,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-01,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-02,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-03,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-04,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-04,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-05,Drought,0.01,mm,0.0002717856453949,Above,Low,1,2028
+Tijuana,2028-05,Flood,0.01,mm,50.0,Below,Low,1,2028
+Tijuana,2028-06,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-07,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-08,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-09,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-10,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-11,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-11,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-12,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2028
+Tijuana,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Tijuana,2028-01,Hurricane,1021.57,hPa,1011.0,Above,High,8,2028
+Tijuana,2028-02,Hurricane,1018.98,hPa,1011.0,Above,High,7,2028
+Tijuana,2028-03,Hurricane,1015.87,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-04,Hurricane,1013.04,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-05,Hurricane,1011.13,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-06,Hurricane,1011.31,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-07,Hurricane,1013.89,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-08,Hurricane,1014.88,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-09,Hurricane,1018.27,hPa,1011.0,Above,High,7,2028
+Tijuana,2028-10,Hurricane,1018.82,hPa,1011.0,Above,High,7,2028
+Tijuana,2028-11,Hurricane,1014.92,hPa,1011.0,Above,High,6,2028
+Tijuana,2028-12,Hurricane,1021.39,hPa,1011.0,Above,High,8,2028
+Tijuana,2028-01,Windstorm,4.68,m/s,11.0,Below,Low,3,2028
+Tijuana,2028-02,Windstorm,7.56,m/s,11.0,Below,Medium,4,2028
+Tijuana,2028-03,Windstorm,17.56,m/s,11.0,Above,Very High,8,2028
+Tijuana,2028-04,Windstorm,9.55,m/s,11.0,Below,Medium,5,2028
+Tijuana,2028-05,Windstorm,5.16,m/s,11.0,Below,Low,3,2028
+Tijuana,2028-06,Windstorm,5.76,m/s,11.0,Below,Low,3,2028
+Tijuana,2028-07,Windstorm,5.74,m/s,11.0,Below,Low,3,2028
+Tijuana,2028-08,Windstorm,6.84,m/s,11.0,Below,Medium,4,2028
+Tijuana,2028-09,Windstorm,5.17,m/s,11.0,Below,Low,3,2028
+Tijuana,2028-10,Windstorm,7.03,m/s,11.0,Below,Medium,4,2028
+Tijuana,2028-11,Windstorm,6.84,m/s,11.0,Below,Medium,4,2028
+Tijuana,2028-12,Windstorm,7.64,m/s,11.0,Below,Medium,4,2028
+Toulouse,2028-01,Heatwave,13.18,°C,32.0,Below,Medium,4,2028
+Toulouse,2028-02,Heatwave,13.63,°C,32.0,Below,Medium,4,2028
+Toulouse,2028-03,Heatwave,19.82,°C,32.0,Below,Medium,5,2028
+Toulouse,2028-04,Heatwave,15.52,°C,32.0,Below,Medium,4,2028
+Toulouse,2028-05,Heatwave,21.56,°C,32.0,Below,Medium,5,2028
+Toulouse,2028-06,Heatwave,24.05,°C,32.0,Below,High,6,2028
+Toulouse,2028-07,Heatwave,34.1,°C,32.0,Above,Very High,8,2028
+Toulouse,2028-08,Heatwave,30.3,°C,32.0,Below,High,7,2028
+Toulouse,2028-09,Heatwave,22.46,°C,32.0,Below,High,6,2028
+Toulouse,2028-10,Heatwave,21.35,°C,32.0,Below,Medium,5,2028
+Toulouse,2028-11,Heatwave,14.18,°C,32.0,Below,Medium,4,2028
+Toulouse,2028-12,Heatwave,8.72,°C,32.0,Below,Low,3,2028
+Toulouse,2028-01,Drought,0.02,mm,0.0112221950109527,Above,Low,1,2028
+Toulouse,2028-01,Flood,0.02,mm,50.0,Below,Low,1,2028
+Toulouse,2028-02,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-03,Drought,0.02,mm,0.0112221950109527,Above,Low,1,2028
+Toulouse,2028-03,Flood,0.02,mm,50.0,Below,Low,1,2028
+Toulouse,2028-04,Drought,0.04,mm,0.0112221950109527,Above,Low,1,2028
+Toulouse,2028-04,Flood,0.04,mm,50.0,Below,Low,1,2028
+Toulouse,2028-05,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-06,Drought,0.16,mm,0.0112221950109527,Above,Low,1,2028
+Toulouse,2028-06,Flood,0.16,mm,50.0,Below,Low,1,2028
+Toulouse,2028-07,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-08,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-09,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-10,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-11,Drought,0.26,mm,0.0112221950109527,Above,Low,1,2028
+Toulouse,2028-11,Flood,0.26,mm,50.0,Below,Low,1,2028
+Toulouse,2028-12,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2028
+Toulouse,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Toulouse,2028-01,Hurricane,1007.79,hPa,1011.0,Below,Medium,5,2028
+Toulouse,2028-02,Hurricane,1019.75,hPa,1011.0,Above,High,7,2028
+Toulouse,2028-03,Hurricane,1016.15,hPa,1011.0,Above,High,7,2028
+Toulouse,2028-04,Hurricane,1014.08,hPa,1011.0,Above,High,6,2028
+Toulouse,2028-05,Hurricane,1015.61,hPa,1011.0,Above,High,6,2028
+Toulouse,2028-06,Hurricane,1016.28,hPa,1011.0,Above,High,7,2028
+Toulouse,2028-07,Hurricane,1015.49,hPa,1011.0,Above,High,6,2028
+Toulouse,2028-08,Hurricane,1021.36,hPa,1011.0,Above,High,8,2028
+Toulouse,2028-09,Hurricane,1021.12,hPa,1011.0,Above,High,7,2028
+Toulouse,2028-10,Hurricane,1021.4,hPa,1011.0,Above,High,8,2028
+Toulouse,2028-11,Hurricane,1010.46,hPa,1011.0,Below,Medium,5,2028
+Toulouse,2028-12,Hurricane,1007.62,hPa,1011.0,Below,Medium,5,2028
+Toulouse,2028-01,Windstorm,3.56,m/s,11.0,Below,Low,2,2028
+Toulouse,2028-02,Windstorm,6.32,m/s,11.0,Below,Medium,3,2028
+Toulouse,2028-03,Windstorm,11.91,m/s,11.0,Above,High,6,2028
+Toulouse,2028-04,Windstorm,12.63,m/s,11.0,Above,High,6,2028
+Toulouse,2028-05,Windstorm,6.81,m/s,11.0,Below,Medium,3,2028
+Toulouse,2028-06,Windstorm,4.81,m/s,11.0,Below,Low,3,2028
+Toulouse,2028-07,Windstorm,3.94,m/s,11.0,Below,Low,2,2028
+Toulouse,2028-08,Windstorm,6.91,m/s,11.0,Below,Medium,4,2028
+Toulouse,2028-09,Windstorm,6.42,m/s,11.0,Below,Medium,3,2028
+Toulouse,2028-10,Windstorm,7.3,m/s,11.0,Below,Medium,4,2028
+Toulouse,2028-11,Windstorm,8.22,m/s,11.0,Below,Medium,4,2028
+Toulouse,2028-12,Windstorm,8.34,m/s,11.0,Below,Medium,4,2028
+Paris,2028-01,Heatwave,13.77,°C,32.0,Below,Medium,4,2028
+Paris,2028-02,Heatwave,12.56,°C,32.0,Below,Medium,4,2028
+Paris,2028-03,Heatwave,15.91,°C,32.0,Below,Medium,4,2028
+Paris,2028-04,Heatwave,13.89,°C,32.0,Below,Medium,4,2028
+Paris,2028-05,Heatwave,18.63,°C,32.0,Below,Medium,5,2028
+Paris,2028-06,Heatwave,21.54,°C,32.0,Below,Medium,5,2028
+Paris,2028-07,Heatwave,31.12,°C,32.0,Below,High,7,2028
+Paris,2028-08,Heatwave,31.12,°C,32.0,Below,High,7,2028
+Paris,2028-09,Heatwave,19.61,°C,32.0,Below,Medium,5,2028
+Paris,2028-10,Heatwave,16.26,°C,32.0,Below,Medium,4,2028
+Paris,2028-11,Heatwave,13.22,°C,32.0,Below,Medium,4,2028
+Paris,2028-12,Heatwave,7.42,°C,32.0,Below,Low,3,2028
+Paris,2028-01,Drought,0.05,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-01,Flood,0.05,mm,50.0,Below,Low,1,2028
+Paris,2028-02,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-02,Flood,0.01,mm,50.0,Below,Low,1,2028
+Paris,2028-03,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-03,Flood,0.01,mm,50.0,Below,Low,1,2028
+Paris,2028-04,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-04,Flood,0.02,mm,50.0,Below,Low,1,2028
+Paris,2028-05,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Paris,2028-06,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+Paris,2028-07,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Paris,2028-08,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Paris,2028-09,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Paris,2028-10,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-10,Flood,0.01,mm,50.0,Below,Low,1,2028
+Paris,2028-11,Drought,1.11,mm,0.0625721248745979,Above,Low,3,2028
+Paris,2028-11,Flood,1.11,mm,50.0,Below,Low,3,2028
+Paris,2028-12,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2028
+Paris,2028-12,Flood,0.0,mm,50.0,Below,Low,1,2028
+Paris,2028-01,Hurricane,998.92,hPa,1011.0,Below,Low,3,2028
+Paris,2028-02,Hurricane,1014.91,hPa,1011.0,Above,High,6,2028
+Paris,2028-03,Hurricane,1012.82,hPa,1011.0,Above,High,6,2028
+Paris,2028-04,Hurricane,1017.83,hPa,1011.0,Above,High,7,2028
+Paris,2028-05,Hurricane,1019.67,hPa,1011.0,Above,High,7,2028
+Paris,2028-06,Hurricane,1018.9,hPa,1011.0,Above,High,7,2028
+Paris,2028-07,Hurricane,1023.77,hPa,1011.0,Above,Very High,8,2028
+Paris,2028-08,Hurricane,1021.59,hPa,1011.0,Above,High,8,2028
+Paris,2028-09,Hurricane,1019.11,hPa,1011.0,Above,High,7,2028
+Paris,2028-10,Hurricane,1011.08,hPa,1011.0,Above,High,6,2028
+Paris,2028-11,Hurricane,1007.84,hPa,1011.0,Below,Medium,5,2028
+Paris,2028-12,Hurricane,1007.98,hPa,1011.0,Below,Medium,5,2028
+Paris,2028-01,Windstorm,8.39,m/s,11.0,Below,Medium,4,2028
+Paris,2028-02,Windstorm,9.23,m/s,11.0,Below,Medium,5,2028
+Paris,2028-03,Windstorm,6.55,m/s,11.0,Below,Medium,3,2028
+Paris,2028-04,Windstorm,8.05,m/s,11.0,Below,Medium,4,2028
+Paris,2028-05,Windstorm,6.28,m/s,11.0,Below,Medium,3,2028
+Paris,2028-06,Windstorm,3.85,m/s,11.0,Below,Low,2,2028
+Paris,2028-07,Windstorm,2.8,m/s,11.0,Below,Low,2,2028
+Paris,2028-08,Windstorm,6.34,m/s,11.0,Below,Medium,3,2028
+Paris,2028-09,Windstorm,6.74,m/s,11.0,Below,Medium,3,2028
+Paris,2028-10,Windstorm,9.72,m/s,11.0,Below,Medium,5,2028
+Paris,2028-11,Windstorm,11.37,m/s,11.0,Above,Medium,5,2028
+Paris,2028-12,Windstorm,11.18,m/s,11.0,Above,Medium,5,2028
+Amsterdam,2028-01,Heatwave,15.38,°C,32.0,Below,Medium,4,2028
+Amsterdam,2028-02,Heatwave,8.25,°C,32.0,Below,Low,3,2028
+Amsterdam,2028-03,Heatwave,16.47,°C,32.0,Below,Medium,4,2028
+Amsterdam,2028-04,Heatwave,13.42,°C,32.0,Below,Medium,4,2028
+Amsterdam,2028-05,Heatwave,17.71,°C,32.0,Below,Medium,5,2028
+Amsterdam,2028-06,Heatwave,17.85,°C,32.0,Below,Medium,5,2028
+Amsterdam,2028-07,Heatwave,24.45,°C,32.0,Below,High,6,2028
+Amsterdam,2028-08,Heatwave,25.27,°C,32.0,Below,High,6,2028
+Amsterdam,2028-09,Heatwave,18.14,°C,32.0,Below,Medium,5,2028
+Amsterdam,2028-10,Heatwave,17.64,°C,32.0,Below,Medium,5,2028
+Amsterdam,2028-11,Heatwave,15.83,°C,32.0,Below,Medium,4,2028
+Amsterdam,2028-12,Heatwave,6.82,°C,32.0,Below,Low,2,2028
+Amsterdam,2028-01,Drought,0.29,mm,0.032008076122475,Above,Low,1,2028
+Amsterdam,2028-01,Flood,0.29,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-02,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-02,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-03,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-03,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-04,Drought,0.01,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-04,Flood,0.01,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-05,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-05,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-06,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-06,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-07,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-07,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-08,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-08,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-09,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-09,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-10,Drought,0.0,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-10,Flood,0.0,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-11,Drought,0.02,mm,0.032008076122475,Below,Low,1,2028
+Amsterdam,2028-11,Flood,0.02,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-12,Drought,0.09,mm,0.032008076122475,Above,Low,1,2028
+Amsterdam,2028-12,Flood,0.09,mm,50.0,Below,Low,1,2028
+Amsterdam,2028-01,Hurricane,997.45,hPa,1011.0,Below,Low,3,2028
+Amsterdam,2028-02,Hurricane,1011.03,hPa,1011.0,Above,High,6,2028
+Amsterdam,2028-03,Hurricane,1006.73,hPa,1011.0,Below,Medium,5,2028
+Amsterdam,2028-04,Hurricane,1015.64,hPa,1011.0,Above,High,6,2028
+Amsterdam,2028-05,Hurricane,1021.54,hPa,1011.0,Above,High,8,2028
+Amsterdam,2028-06,Hurricane,1022.56,hPa,1011.0,Above,Very High,8,2028
+Amsterdam,2028-07,Hurricane,1025.54,hPa,1011.0,Above,Very High,8,2028
+Amsterdam,2028-08,Hurricane,1021.26,hPa,1011.0,Above,High,8,2028
+Amsterdam,2028-09,Hurricane,1020.64,hPa,1011.0,Above,High,7,2028
+Amsterdam,2028-10,Hurricane,1016.67,hPa,1011.0,Above,High,7,2028
+Amsterdam,2028-11,Hurricane,1001.31,hPa,1011.0,Below,Medium,4,2028
+Amsterdam,2028-12,Hurricane,1003.59,hPa,1011.0,Below,Medium,4,2028
+Amsterdam,2028-01,Windstorm,13.47,m/s,11.0,Above,High,6,2028
+Amsterdam,2028-02,Windstorm,13.37,m/s,11.0,Above,High,6,2028
+Amsterdam,2028-03,Windstorm,7.83,m/s,11.0,Below,Medium,4,2028
+Amsterdam,2028-04,Windstorm,6.74,m/s,11.0,Below,Medium,3,2028
+Amsterdam,2028-05,Windstorm,5.41,m/s,11.0,Below,Low,3,2028
+Amsterdam,2028-06,Windstorm,4.64,m/s,11.0,Below,Low,3,2028
+Amsterdam,2028-07,Windstorm,4.86,m/s,11.0,Below,Low,3,2028
+Amsterdam,2028-08,Windstorm,7.43,m/s,11.0,Below,Medium,4,2028
+Amsterdam,2028-09,Windstorm,9.24,m/s,11.0,Below,Medium,5,2028
+Amsterdam,2028-10,Windstorm,9.49,m/s,11.0,Below,Medium,5,2028
+Amsterdam,2028-11,Windstorm,13.3,m/s,11.0,Above,High,6,2028
+Amsterdam,2028-12,Windstorm,12.44,m/s,11.0,Above,High,6,2028

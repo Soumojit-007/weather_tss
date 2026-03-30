@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# CSV files
+above_threshold_counts.csv
+predicted_crime_corrected.csv
+# REMOVE this line if you want to keep datasets in repo
+# *.csv
+
+# Docker
+*.pid
+
+# Build files
+dist/
+build/
+
+# Cache
+.cache/
+
+# Secrets
+.env
+
+# Node (future frontend)
+node_modules/

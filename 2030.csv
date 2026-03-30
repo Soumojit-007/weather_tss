@@ -1,0 +1,721 @@
+City,Month,Disaster,Value,Unit,Threshold,Above/Below,Severity,Scale,Year
+New York City,2030-01,Heatwave,9.0,°C,32.0,Below,Low,3,2030
+New York City,2030-02,Heatwave,12.42,°C,32.0,Below,Medium,4,2030
+New York City,2030-03,Heatwave,14.35,°C,32.0,Below,Medium,4,2030
+New York City,2030-04,Heatwave,19.22,°C,32.0,Below,Medium,5,2030
+New York City,2030-05,Heatwave,24.06,°C,32.0,Below,High,6,2030
+New York City,2030-06,Heatwave,25.76,°C,32.0,Below,High,6,2030
+New York City,2030-07,Heatwave,29.61,°C,32.0,Below,High,7,2030
+New York City,2030-08,Heatwave,29.64,°C,32.0,Below,High,7,2030
+New York City,2030-09,Heatwave,29.6,°C,32.0,Below,High,7,2030
+New York City,2030-10,Heatwave,21.51,°C,32.0,Below,Medium,5,2030
+New York City,2030-11,Heatwave,19.16,°C,32.0,Below,Medium,5,2030
+New York City,2030-12,Heatwave,12.21,°C,32.0,Below,Medium,4,2030
+New York City,2030-01,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-02,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-03,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-04,Drought,0.01,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-04,Flood,0.01,mm,50.0,Below,Low,1,2030
+New York City,2030-05,Drought,0.04,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-05,Flood,0.04,mm,50.0,Below,Low,1,2030
+New York City,2030-06,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-07,Drought,0.03,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-07,Flood,0.03,mm,50.0,Below,Low,1,2030
+New York City,2030-08,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-09,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-10,Drought,0.49,mm,0.0621003741262693,Above,Low,2,2030
+New York City,2030-10,Flood,0.49,mm,50.0,Below,Low,2,2030
+New York City,2030-11,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-12,Drought,0.0,mm,0.0621003741262693,Below,Low,1,2030
+New York City,2030-12,Flood,0.0,mm,50.0,Below,Low,1,2030
+New York City,2030-01,Hurricane,1027.75,hPa,1011.0,Above,Very High,9,2030
+New York City,2030-02,Hurricane,1017.6,hPa,1011.0,Above,High,7,2030
+New York City,2030-03,Hurricane,1013.55,hPa,1011.0,Above,High,6,2030
+New York City,2030-04,Hurricane,1011.64,hPa,1011.0,Above,High,6,2030
+New York City,2030-05,Hurricane,1010.71,hPa,1011.0,Below,High,6,2030
+New York City,2030-06,Hurricane,1016.95,hPa,1011.0,Above,High,7,2030
+New York City,2030-07,Hurricane,1015.37,hPa,1011.0,Above,High,6,2030
+New York City,2030-08,Hurricane,1015.46,hPa,1011.0,Above,High,6,2030
+New York City,2030-09,Hurricane,1015.33,hPa,1011.0,Above,High,6,2030
+New York City,2030-10,Hurricane,1025.9,hPa,1011.0,Above,Very High,8,2030
+New York City,2030-11,Hurricane,1019.6,hPa,1011.0,Above,High,7,2030
+New York City,2030-12,Hurricane,1023.24,hPa,1011.0,Above,Very High,8,2030
+New York City,2030-01,Windstorm,21.24,m/s,11.0,Above,Very High,10,2030
+New York City,2030-02,Windstorm,16.49,m/s,11.0,Above,High,8,2030
+New York City,2030-03,Windstorm,16.62,m/s,11.0,Above,Very High,8,2030
+New York City,2030-04,Windstorm,11.74,m/s,11.0,Above,High,6,2030
+New York City,2030-05,Windstorm,6.99,m/s,11.0,Below,Medium,4,2030
+New York City,2030-06,Windstorm,7.26,m/s,11.0,Below,Medium,4,2030
+New York City,2030-07,Windstorm,5.82,m/s,11.0,Below,Low,3,2030
+New York City,2030-08,Windstorm,7.32,m/s,11.0,Below,Medium,4,2030
+New York City,2030-09,Windstorm,3.9,m/s,11.0,Below,Low,2,2030
+New York City,2030-10,Windstorm,7.29,m/s,11.0,Below,Medium,4,2030
+New York City,2030-11,Windstorm,7.27,m/s,11.0,Below,Medium,4,2030
+New York City,2030-12,Windstorm,17.02,m/s,11.0,Above,Very High,8,2030
+San Francisco Bay Area,2030-01,Heatwave,12.72,°C,32.0,Below,Medium,4,2030
+San Francisco Bay Area,2030-02,Heatwave,13.28,°C,32.0,Below,Medium,4,2030
+San Francisco Bay Area,2030-03,Heatwave,16.25,°C,32.0,Below,Medium,4,2030
+San Francisco Bay Area,2030-04,Heatwave,19.42,°C,32.0,Below,Medium,5,2030
+San Francisco Bay Area,2030-05,Heatwave,22.66,°C,32.0,Below,High,6,2030
+San Francisco Bay Area,2030-06,Heatwave,24.01,°C,32.0,Below,High,6,2030
+San Francisco Bay Area,2030-07,Heatwave,26.4,°C,32.0,Below,High,6,2030
+San Francisco Bay Area,2030-08,Heatwave,27.0,°C,32.0,Below,High,6,2030
+San Francisco Bay Area,2030-09,Heatwave,26.49,°C,32.0,Below,High,6,2030
+San Francisco Bay Area,2030-10,Heatwave,23.7,°C,32.0,Below,High,6,2030
+San Francisco Bay Area,2030-11,Heatwave,19.92,°C,32.0,Below,Medium,5,2030
+San Francisco Bay Area,2030-12,Heatwave,14.67,°C,32.0,Below,Medium,4,2030
+San Francisco Bay Area,2030-01,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-02,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-03,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-04,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-04,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-05,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-06,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-07,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-08,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-09,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-10,Drought,0.0,mm,9.756336713004153e-06,Above,Low,1,2030
+San Francisco Bay Area,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-11,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-12,Drought,0.0,mm,9.756336713004153e-06,Below,Low,1,2030
+San Francisco Bay Area,2030-12,Flood,0.0,mm,50.0,Below,Low,1,2030
+San Francisco Bay Area,2030-01,Tornado,1034.15,hPa,1011.0,Above,Very High,10,2030
+San Francisco Bay Area,2030-02,Tornado,1016.93,hPa,1011.0,Above,High,7,2030
+San Francisco Bay Area,2030-03,Tornado,1013.96,hPa,1011.0,Above,High,6,2030
+San Francisco Bay Area,2030-04,Tornado,1013.89,hPa,1011.0,Above,High,6,2030
+San Francisco Bay Area,2030-05,Tornado,1012.94,hPa,1011.0,Above,High,6,2030
+San Francisco Bay Area,2030-06,Tornado,1014.35,hPa,1011.0,Above,High,6,2030
+San Francisco Bay Area,2030-07,Tornado,1013.95,hPa,1011.0,Above,High,6,2030
+San Francisco Bay Area,2030-08,Tornado,1013.81,hPa,1011.0,Above,High,6,2030
+San Francisco Bay Area,2030-09,Tornado,1016.17,hPa,1011.0,Above,High,7,2030
+San Francisco Bay Area,2030-10,Tornado,1026.88,hPa,1011.0,Above,Very High,9,2030
+San Francisco Bay Area,2030-11,Tornado,1024.88,hPa,1011.0,Above,Very High,8,2030
+San Francisco Bay Area,2030-12,Tornado,1024.86,hPa,1011.0,Above,Very High,8,2030
+San Francisco Bay Area,2030-01,Windstorm,9.79,m/s,11.0,Below,Medium,5,2030
+San Francisco Bay Area,2030-02,Windstorm,15.76,m/s,11.0,Above,High,7,2030
+San Francisco Bay Area,2030-03,Windstorm,13.89,m/s,11.0,Above,High,7,2030
+San Francisco Bay Area,2030-04,Windstorm,10.51,m/s,11.0,Below,Medium,5,2030
+San Francisco Bay Area,2030-05,Windstorm,3.9,m/s,11.0,Below,Low,2,2030
+San Francisco Bay Area,2030-06,Windstorm,3.81,m/s,11.0,Below,Low,2,2030
+San Francisco Bay Area,2030-07,Windstorm,3.48,m/s,11.0,Below,Low,2,2030
+San Francisco Bay Area,2030-08,Windstorm,5.78,m/s,11.0,Below,Low,3,2030
+San Francisco Bay Area,2030-09,Windstorm,2.59,m/s,11.0,Below,Low,2,2030
+San Francisco Bay Area,2030-10,Windstorm,6.48,m/s,11.0,Below,Medium,3,2030
+San Francisco Bay Area,2030-11,Windstorm,5.99,m/s,11.0,Below,Low,3,2030
+San Francisco Bay Area,2030-12,Windstorm,8.48,m/s,11.0,Below,Medium,4,2030
+Los Angeles,2030-01,Heatwave,7.02,°C,32.0,Below,Low,3,2030
+Los Angeles,2030-02,Heatwave,15.93,°C,32.0,Below,Medium,4,2030
+Los Angeles,2030-03,Heatwave,19.95,°C,32.0,Below,Medium,5,2030
+Los Angeles,2030-04,Heatwave,24.47,°C,32.0,Below,High,6,2030
+Los Angeles,2030-05,Heatwave,27.55,°C,32.0,Below,High,7,2030
+Los Angeles,2030-06,Heatwave,31.0,°C,32.0,Below,High,7,2030
+Los Angeles,2030-07,Heatwave,35.57,°C,32.0,Above,Very High,8,2030
+Los Angeles,2030-08,Heatwave,35.59,°C,32.0,Above,Very High,8,2030
+Los Angeles,2030-09,Heatwave,35.52,°C,32.0,Above,Very High,8,2030
+Los Angeles,2030-10,Heatwave,26.62,°C,32.0,Below,High,6,2030
+Los Angeles,2030-11,Heatwave,20.12,°C,32.0,Below,Medium,5,2030
+Los Angeles,2030-12,Heatwave,7.02,°C,32.0,Below,Low,3,2030
+Los Angeles,2030-01,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-02,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-03,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-04,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-04,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-05,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-06,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-07,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-08,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-09,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-10,Drought,1.07,mm,0.0095467093425658,Above,Low,3,2030
+Los Angeles,2030-10,Flood,1.07,mm,50.0,Below,Low,3,2030
+Los Angeles,2030-11,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-12,Drought,0.0,mm,0.0095467093425658,Below,Low,1,2030
+Los Angeles,2030-12,Flood,0.0,mm,50.0,Below,Low,1,2030
+Los Angeles,2030-01,Tornado,1030.83,hPa,1011.0,Above,Very High,9,2030
+Los Angeles,2030-02,Tornado,1017.37,hPa,1011.0,Above,High,7,2030
+Los Angeles,2030-03,Tornado,1014.92,hPa,1011.0,Above,High,6,2030
+Los Angeles,2030-04,Tornado,1009.36,hPa,1011.0,Below,Medium,5,2030
+Los Angeles,2030-05,Tornado,1005.34,hPa,1011.0,Below,Medium,4,2030
+Los Angeles,2030-06,Tornado,1009.91,hPa,1011.0,Below,Medium,5,2030
+Los Angeles,2030-07,Tornado,1011.07,hPa,1011.0,Above,High,6,2030
+Los Angeles,2030-08,Tornado,1009.9,hPa,1011.0,Below,Medium,5,2030
+Los Angeles,2030-09,Tornado,1016.27,hPa,1011.0,Above,High,7,2030
+Los Angeles,2030-10,Tornado,1024.09,hPa,1011.0,Above,Very High,8,2030
+Los Angeles,2030-11,Tornado,1024.83,hPa,1011.0,Above,Very High,8,2030
+Los Angeles,2030-12,Tornado,1024.94,hPa,1011.0,Above,Very High,8,2030
+Los Angeles,2030-01,Windstorm,9.58,m/s,11.0,Below,Medium,5,2030
+Los Angeles,2030-02,Windstorm,12.72,m/s,11.0,Above,High,6,2030
+Los Angeles,2030-03,Windstorm,14.37,m/s,11.0,Above,High,7,2030
+Los Angeles,2030-04,Windstorm,13.36,m/s,11.0,Above,High,6,2030
+Los Angeles,2030-05,Windstorm,10.29,m/s,11.0,Below,Medium,5,2030
+Los Angeles,2030-06,Windstorm,6.23,m/s,11.0,Below,Low,3,2030
+Los Angeles,2030-07,Windstorm,3.72,m/s,11.0,Below,Low,2,2030
+Los Angeles,2030-08,Windstorm,4.59,m/s,11.0,Below,Low,3,2030
+Los Angeles,2030-09,Windstorm,5.99,m/s,11.0,Below,Low,3,2030
+Los Angeles,2030-10,Windstorm,7.99,m/s,11.0,Below,Medium,4,2030
+Los Angeles,2030-11,Windstorm,6.72,m/s,11.0,Below,Medium,3,2030
+Los Angeles,2030-12,Windstorm,8.91,m/s,11.0,Below,Medium,4,2030
+Chicago,2030-01,Heatwave,12.43,°C,32.0,Below,Medium,4,2030
+Chicago,2030-02,Heatwave,13.69,°C,32.0,Below,Medium,4,2030
+Chicago,2030-03,Heatwave,14.13,°C,32.0,Below,Medium,4,2030
+Chicago,2030-04,Heatwave,21.93,°C,32.0,Below,Medium,5,2030
+Chicago,2030-05,Heatwave,24.77,°C,32.0,Below,High,6,2030
+Chicago,2030-06,Heatwave,24.05,°C,32.0,Below,High,6,2030
+Chicago,2030-07,Heatwave,31.21,°C,32.0,Below,High,7,2030
+Chicago,2030-08,Heatwave,36.54,°C,32.0,Above,Very High,8,2030
+Chicago,2030-09,Heatwave,29.47,°C,32.0,Below,High,7,2030
+Chicago,2030-10,Heatwave,23.06,°C,32.0,Below,High,6,2030
+Chicago,2030-11,Heatwave,22.22,°C,32.0,Below,High,6,2030
+Chicago,2030-12,Heatwave,13.78,°C,32.0,Below,Medium,4,2030
+Chicago,2030-01,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-02,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-03,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-04,Drought,0.45,mm,0.0115479307937854,Above,Low,2,2030
+Chicago,2030-04,Flood,0.45,mm,50.0,Below,Low,2,2030
+Chicago,2030-05,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-06,Drought,0.04,mm,0.0115479307937854,Above,Low,1,2030
+Chicago,2030-06,Flood,0.04,mm,50.0,Below,Low,1,2030
+Chicago,2030-07,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-08,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-09,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-10,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-11,Drought,0.0,mm,0.0115479307937854,Below,Low,1,2030
+Chicago,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+Chicago,2030-12,Drought,0.02,mm,0.0115479307937854,Above,Low,1,2030
+Chicago,2030-12,Flood,0.02,mm,50.0,Below,Low,1,2030
+Chicago,2030-01,Hurricane,1025.76,hPa,1011.0,Above,Very High,8,2030
+Chicago,2030-02,Hurricane,1018.34,hPa,1011.0,Above,High,7,2030
+Chicago,2030-03,Hurricane,1010.26,hPa,1011.0,Below,Medium,5,2030
+Chicago,2030-04,Hurricane,1010.01,hPa,1011.0,Below,Medium,5,2030
+Chicago,2030-05,Hurricane,1010.73,hPa,1011.0,Below,High,6,2030
+Chicago,2030-06,Hurricane,1018.21,hPa,1011.0,Above,High,7,2030
+Chicago,2030-07,Hurricane,1015.53,hPa,1011.0,Above,High,6,2030
+Chicago,2030-08,Hurricane,1014.57,hPa,1011.0,Above,High,6,2030
+Chicago,2030-09,Hurricane,1015.12,hPa,1011.0,Above,High,6,2030
+Chicago,2030-10,Hurricane,1026.64,hPa,1011.0,Above,Very High,9,2030
+Chicago,2030-11,Hurricane,1014.99,hPa,1011.0,Above,High,6,2030
+Chicago,2030-12,Hurricane,1020.03,hPa,1011.0,Above,High,7,2030
+Chicago,2030-01,Windstorm,14.08,m/s,11.0,Above,High,7,2030
+Chicago,2030-02,Windstorm,8.77,m/s,11.0,Below,Medium,4,2030
+Chicago,2030-03,Windstorm,9.52,m/s,11.0,Below,Medium,5,2030
+Chicago,2030-04,Windstorm,8.26,m/s,11.0,Below,Medium,4,2030
+Chicago,2030-05,Windstorm,6.15,m/s,11.0,Below,Low,3,2030
+Chicago,2030-06,Windstorm,5.09,m/s,11.0,Below,Low,3,2030
+Chicago,2030-07,Windstorm,4.6,m/s,11.0,Below,Low,3,2030
+Chicago,2030-08,Windstorm,6.3,m/s,11.0,Below,Medium,3,2030
+Chicago,2030-09,Windstorm,4.83,m/s,11.0,Below,Low,3,2030
+Chicago,2030-10,Windstorm,9.24,m/s,11.0,Below,Medium,5,2030
+Chicago,2030-11,Windstorm,7.32,m/s,11.0,Below,Medium,4,2030
+Chicago,2030-12,Windstorm,16.04,m/s,11.0,Above,High,8,2030
+Houston,2030-01,Heatwave,12.57,°C,32.0,Below,Medium,4,2030
+Houston,2030-02,Heatwave,25.62,°C,32.0,Below,High,6,2030
+Houston,2030-03,Heatwave,26.21,°C,32.0,Below,High,6,2030
+Houston,2030-04,Heatwave,33.71,°C,32.0,Above,Very High,8,2030
+Houston,2030-05,Heatwave,36.21,°C,32.0,Above,Very High,8,2030
+Houston,2030-06,Heatwave,40.88,°C,32.0,Above,Very High,9,2030
+Houston,2030-07,Heatwave,44.66,°C,32.0,Above,Very High,10,2030
+Houston,2030-08,Heatwave,42.3,°C,32.0,Above,Very High,9,2030
+Houston,2030-09,Heatwave,37.44,°C,32.0,Above,Very High,9,2030
+Houston,2030-10,Heatwave,34.67,°C,32.0,Above,Very High,8,2030
+Houston,2030-11,Heatwave,26.36,°C,32.0,Below,High,6,2030
+Houston,2030-12,Heatwave,12.57,°C,32.0,Below,Medium,4,2030
+Houston,2030-01,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-02,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-03,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-04,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-04,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-05,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-06,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-07,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-08,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-09,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-10,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-11,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-12,Drought,0.0,mm,0.0,Above,Low,1,2030
+Houston,2030-12,Flood,0.0,mm,50.0,Below,Low,1,2030
+Houston,2030-01,Tornado,1028.2,hPa,1011.0,Above,Very High,9,2030
+Houston,2030-02,Tornado,1015.43,hPa,1011.0,Above,High,6,2030
+Houston,2030-03,Tornado,1011.77,hPa,1011.0,Above,High,6,2030
+Houston,2030-04,Tornado,1007.57,hPa,1011.0,Below,Medium,5,2030
+Houston,2030-05,Tornado,1007.94,hPa,1011.0,Below,Medium,5,2030
+Houston,2030-06,Tornado,1007.61,hPa,1011.0,Below,Medium,5,2030
+Houston,2030-07,Tornado,1011.32,hPa,1011.0,Above,High,6,2030
+Houston,2030-08,Tornado,1009.06,hPa,1011.0,Below,Medium,5,2030
+Houston,2030-09,Tornado,1012.95,hPa,1011.0,Above,High,6,2030
+Houston,2030-10,Tornado,1020.65,hPa,1011.0,Above,High,7,2030
+Houston,2030-11,Tornado,1021.13,hPa,1011.0,Above,High,8,2030
+Houston,2030-12,Tornado,1028.2,hPa,1011.0,Above,Very High,9,2030
+Houston,2030-01,Windstorm,10.02,m/s,11.0,Below,Medium,5,2030
+Houston,2030-02,Windstorm,13.19,m/s,11.0,Above,High,6,2030
+Houston,2030-03,Windstorm,11.24,m/s,11.0,Above,Medium,5,2030
+Houston,2030-04,Windstorm,10.69,m/s,11.0,Below,Medium,5,2030
+Houston,2030-05,Windstorm,11.67,m/s,11.0,Above,High,6,2030
+Houston,2030-06,Windstorm,7.02,m/s,11.0,Below,Medium,4,2030
+Houston,2030-07,Windstorm,6.75,m/s,11.0,Below,Medium,3,2030
+Houston,2030-08,Windstorm,9.68,m/s,11.0,Below,Medium,5,2030
+Houston,2030-09,Windstorm,12.56,m/s,11.0,Above,High,6,2030
+Houston,2030-10,Windstorm,13.13,m/s,11.0,Above,High,6,2030
+Houston,2030-11,Windstorm,3.85,m/s,11.0,Below,Low,2,2030
+Houston,2030-12,Windstorm,10.64,m/s,11.0,Below,Medium,5,2030
+London,2030-01,Heatwave,4.77,°C,32.0,Below,Low,2,2030
+London,2030-02,Heatwave,6.59,°C,32.0,Below,Low,2,2030
+London,2030-03,Heatwave,8.89,°C,32.0,Below,Low,3,2030
+London,2030-04,Heatwave,12.76,°C,32.0,Below,Medium,4,2030
+London,2030-05,Heatwave,16.25,°C,32.0,Below,Medium,4,2030
+London,2030-06,Heatwave,18.23,°C,32.0,Below,Medium,5,2030
+London,2030-07,Heatwave,21.09,°C,32.0,Below,Medium,5,2030
+London,2030-08,Heatwave,22.13,°C,32.0,Below,Medium,5,2030
+London,2030-09,Heatwave,18.0,°C,32.0,Below,Medium,5,2030
+London,2030-10,Heatwave,16.76,°C,32.0,Below,Medium,4,2030
+London,2030-11,Heatwave,13.49,°C,32.0,Below,Medium,4,2030
+London,2030-12,Heatwave,12.56,°C,32.0,Below,Medium,4,2030
+London,2030-01,Drought,0.06,mm,0.0118871893843536,Above,Low,1,2030
+London,2030-01,Flood,0.06,mm,50.0,Below,Low,1,2030
+London,2030-02,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-03,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-04,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-04,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-05,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-06,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-07,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-08,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-09,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-10,Drought,0.0,mm,0.0118871893843536,Below,Low,1,2030
+London,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+London,2030-11,Drought,0.16,mm,0.0118871893843536,Above,Low,1,2030
+London,2030-11,Flood,0.16,mm,50.0,Below,Low,1,2030
+London,2030-12,Drought,0.14,mm,0.0118871893843536,Above,Low,1,2030
+London,2030-12,Flood,0.14,mm,50.0,Below,Low,1,2030
+London,2030-01,Hurricane,1012.58,hPa,1011.0,Above,High,6,2030
+London,2030-02,Hurricane,1004.73,hPa,1011.0,Below,Medium,4,2030
+London,2030-03,Hurricane,1006.6,hPa,1011.0,Below,Medium,5,2030
+London,2030-04,Hurricane,1015.22,hPa,1011.0,Above,High,6,2030
+London,2030-05,Hurricane,1026.06,hPa,1011.0,Above,Very High,8,2030
+London,2030-06,Hurricane,1022.12,hPa,1011.0,Above,High,8,2030
+London,2030-07,Hurricane,1025.65,hPa,1011.0,Above,Very High,8,2030
+London,2030-08,Hurricane,1033.12,hPa,1011.0,Above,Very High,10,2030
+London,2030-09,Hurricane,1019.67,hPa,1011.0,Above,High,7,2030
+London,2030-10,Hurricane,1019.64,hPa,1011.0,Above,High,7,2030
+London,2030-11,Hurricane,999.1,hPa,1011.0,Below,Medium,3,2030
+London,2030-12,Hurricane,999.31,hPa,1011.0,Below,Medium,3,2030
+London,2030-01,Windstorm,10.86,m/s,11.0,Below,Medium,5,2030
+London,2030-02,Windstorm,11.41,m/s,11.0,Above,Medium,5,2030
+London,2030-03,Windstorm,7.09,m/s,11.0,Below,Medium,4,2030
+London,2030-04,Windstorm,12.66,m/s,11.0,Above,High,6,2030
+London,2030-05,Windstorm,7.68,m/s,11.0,Below,Medium,4,2030
+London,2030-06,Windstorm,3.45,m/s,11.0,Below,Low,2,2030
+London,2030-07,Windstorm,5.31,m/s,11.0,Below,Low,3,2030
+London,2030-08,Windstorm,4.38,m/s,11.0,Below,Low,2,2030
+London,2030-09,Windstorm,8.59,m/s,11.0,Below,Medium,4,2030
+London,2030-10,Windstorm,7.24,m/s,11.0,Below,Medium,4,2030
+London,2030-11,Windstorm,10.92,m/s,11.0,Below,Medium,5,2030
+London,2030-12,Windstorm,15.43,m/s,11.0,Above,High,7,2030
+Vancouver,2030-01,Heatwave,6.99,°C,32.0,Below,Low,3,2030
+Vancouver,2030-02,Heatwave,7.29,°C,32.0,Below,Low,3,2030
+Vancouver,2030-03,Heatwave,12.21,°C,32.0,Below,Medium,4,2030
+Vancouver,2030-04,Heatwave,15.19,°C,32.0,Below,Medium,4,2030
+Vancouver,2030-05,Heatwave,16.42,°C,32.0,Below,Medium,4,2030
+Vancouver,2030-06,Heatwave,17.81,°C,32.0,Below,Medium,5,2030
+Vancouver,2030-07,Heatwave,20.6,°C,32.0,Below,Medium,5,2030
+Vancouver,2030-08,Heatwave,24.08,°C,32.0,Below,High,6,2030
+Vancouver,2030-09,Heatwave,17.14,°C,32.0,Below,Medium,5,2030
+Vancouver,2030-10,Heatwave,16.15,°C,32.0,Below,Medium,4,2030
+Vancouver,2030-11,Heatwave,15.6,°C,32.0,Below,Medium,4,2030
+Vancouver,2030-12,Heatwave,13.98,°C,32.0,Below,Medium,4,2030
+Vancouver,2030-01,Drought,0.04,mm,0.017498252703758,Above,Low,1,2030
+Vancouver,2030-01,Flood,0.04,mm,50.0,Below,Low,1,2030
+Vancouver,2030-02,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-03,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-04,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-04,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-05,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-06,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-07,Drought,0.01,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-07,Flood,0.01,mm,50.0,Below,Low,1,2030
+Vancouver,2030-08,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-09,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-10,Drought,0.0,mm,0.017498252703758,Below,Low,1,2030
+Vancouver,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Vancouver,2030-11,Drought,0.07,mm,0.017498252703758,Above,Low,1,2030
+Vancouver,2030-11,Flood,0.07,mm,50.0,Below,Low,1,2030
+Vancouver,2030-12,Drought,0.08,mm,0.017498252703758,Above,Low,1,2030
+Vancouver,2030-12,Flood,0.08,mm,50.0,Below,Low,1,2030
+Vancouver,2030-01,Hurricane,1014.85,hPa,1011.0,Above,High,6,2030
+Vancouver,2030-02,Hurricane,1007.46,hPa,1011.0,Below,Medium,5,2030
+Vancouver,2030-03,Hurricane,1007.57,hPa,1011.0,Below,Medium,5,2030
+Vancouver,2030-04,Hurricane,1014.95,hPa,1011.0,Above,High,6,2030
+Vancouver,2030-05,Hurricane,1022.96,hPa,1011.0,Above,Very High,8,2030
+Vancouver,2030-06,Hurricane,1024.14,hPa,1011.0,Above,Very High,8,2030
+Vancouver,2030-07,Hurricane,1025.12,hPa,1011.0,Above,Very High,8,2030
+Vancouver,2030-08,Hurricane,1025.6,hPa,1011.0,Above,Very High,8,2030
+Vancouver,2030-09,Hurricane,1021.98,hPa,1011.0,Above,High,8,2030
+Vancouver,2030-10,Hurricane,1025.3,hPa,1011.0,Above,Very High,8,2030
+Vancouver,2030-11,Hurricane,1006.53,hPa,1011.0,Below,Medium,5,2030
+Vancouver,2030-12,Hurricane,1006.72,hPa,1011.0,Below,Medium,5,2030
+Vancouver,2030-01,Windstorm,12.05,m/s,11.0,Above,High,6,2030
+Vancouver,2030-02,Windstorm,10.9,m/s,11.0,Below,Medium,5,2030
+Vancouver,2030-03,Windstorm,7.98,m/s,11.0,Below,Medium,4,2030
+Vancouver,2030-04,Windstorm,12.22,m/s,11.0,Above,High,6,2030
+Vancouver,2030-05,Windstorm,9.86,m/s,11.0,Below,Medium,5,2030
+Vancouver,2030-06,Windstorm,4.34,m/s,11.0,Below,Low,2,2030
+Vancouver,2030-07,Windstorm,6.25,m/s,11.0,Below,Low,3,2030
+Vancouver,2030-08,Windstorm,5.77,m/s,11.0,Below,Low,3,2030
+Vancouver,2030-09,Windstorm,8.1,m/s,11.0,Below,Medium,4,2030
+Vancouver,2030-10,Windstorm,10.26,m/s,11.0,Below,Medium,5,2030
+Vancouver,2030-11,Windstorm,13.39,m/s,11.0,Above,High,6,2030
+Vancouver,2030-12,Windstorm,11.85,m/s,11.0,Above,High,6,2030
+Toronto,2030-01,Heatwave,9.3,°C,32.0,Below,Low,3,2030
+Toronto,2030-02,Heatwave,13.91,°C,32.0,Below,Medium,4,2030
+Toronto,2030-03,Heatwave,16.56,°C,32.0,Below,Medium,4,2030
+Toronto,2030-04,Heatwave,18.57,°C,32.0,Below,Medium,5,2030
+Toronto,2030-05,Heatwave,21.15,°C,32.0,Below,Medium,5,2030
+Toronto,2030-06,Heatwave,21.15,°C,32.0,Below,Medium,5,2030
+Toronto,2030-07,Heatwave,22.98,°C,32.0,Below,High,6,2030
+Toronto,2030-08,Heatwave,34.13,°C,32.0,Above,Very High,8,2030
+Toronto,2030-09,Heatwave,21.39,°C,32.0,Below,Medium,5,2030
+Toronto,2030-10,Heatwave,21.15,°C,32.0,Below,Medium,5,2030
+Toronto,2030-11,Heatwave,19.84,°C,32.0,Below,Medium,5,2030
+Toronto,2030-12,Heatwave,14.53,°C,32.0,Below,Medium,4,2030
+Toronto,2030-01,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-02,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-03,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-04,Drought,1.18,mm,0.0492117484755135,Above,Low,3,2030
+Toronto,2030-04,Flood,1.18,mm,50.0,Below,Low,3,2030
+Toronto,2030-05,Drought,0.05,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-05,Flood,0.05,mm,50.0,Below,Low,1,2030
+Toronto,2030-06,Drought,0.8,mm,0.0492117484755135,Above,Low,2,2030
+Toronto,2030-06,Flood,0.8,mm,50.0,Below,Low,2,2030
+Toronto,2030-07,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-08,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-09,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-10,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-11,Drought,0.0,mm,0.0492117484755135,Below,Low,1,2030
+Toronto,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toronto,2030-12,Drought,0.59,mm,0.0492117484755135,Above,Low,2,2030
+Toronto,2030-12,Flood,0.59,mm,50.0,Below,Low,2,2030
+Toronto,2030-01,Hurricane,1027.49,hPa,1011.0,Above,Very High,9,2030
+Toronto,2030-02,Hurricane,1022.31,hPa,1011.0,Above,High,8,2030
+Toronto,2030-03,Hurricane,1010.32,hPa,1011.0,Below,Medium,5,2030
+Toronto,2030-04,Hurricane,1009.28,hPa,1011.0,Below,Medium,5,2030
+Toronto,2030-05,Hurricane,1011.02,hPa,1011.0,Above,High,6,2030
+Toronto,2030-06,Hurricane,1022.19,hPa,1011.0,Above,High,8,2030
+Toronto,2030-07,Hurricane,1019.32,hPa,1011.0,Above,High,7,2030
+Toronto,2030-08,Hurricane,1017.99,hPa,1011.0,Above,High,7,2030
+Toronto,2030-09,Hurricane,1018.25,hPa,1011.0,Above,High,7,2030
+Toronto,2030-10,Hurricane,1027.76,hPa,1011.0,Above,Very High,9,2030
+Toronto,2030-11,Hurricane,1018.23,hPa,1011.0,Above,High,7,2030
+Toronto,2030-12,Hurricane,1024.1,hPa,1011.0,Above,Very High,8,2030
+Toronto,2030-01,Windstorm,9.75,m/s,11.0,Below,Medium,5,2030
+Toronto,2030-02,Windstorm,8.54,m/s,11.0,Below,Medium,4,2030
+Toronto,2030-03,Windstorm,8.08,m/s,11.0,Below,Medium,4,2030
+Toronto,2030-04,Windstorm,4.93,m/s,11.0,Below,Low,3,2030
+Toronto,2030-05,Windstorm,3.35,m/s,11.0,Below,Low,2,2030
+Toronto,2030-06,Windstorm,3.29,m/s,11.0,Below,Low,2,2030
+Toronto,2030-07,Windstorm,3.48,m/s,11.0,Below,Low,2,2030
+Toronto,2030-08,Windstorm,6.35,m/s,11.0,Below,Medium,3,2030
+Toronto,2030-09,Windstorm,4.87,m/s,11.0,Below,Low,3,2030
+Toronto,2030-10,Windstorm,9.79,m/s,11.0,Below,Medium,5,2030
+Toronto,2030-11,Windstorm,9.26,m/s,11.0,Below,Medium,5,2030
+Toronto,2030-12,Windstorm,12.2,m/s,11.0,Above,High,6,2030
+Tijuana,2030-01,Heatwave,9.63,°C,32.0,Below,Low,3,2030
+Tijuana,2030-02,Heatwave,22.74,°C,32.0,Below,High,6,2030
+Tijuana,2030-03,Heatwave,22.83,°C,32.0,Below,High,6,2030
+Tijuana,2030-04,Heatwave,29.95,°C,32.0,Below,High,7,2030
+Tijuana,2030-05,Heatwave,32.85,°C,32.0,Above,High,8,2030
+Tijuana,2030-06,Heatwave,37.57,°C,32.0,Above,Very High,9,2030
+Tijuana,2030-07,Heatwave,41.62,°C,32.0,Above,Very High,9,2030
+Tijuana,2030-08,Heatwave,39.31,°C,32.0,Above,Very High,9,2030
+Tijuana,2030-09,Heatwave,36.93,°C,32.0,Above,Very High,8,2030
+Tijuana,2030-10,Heatwave,31.39,°C,32.0,Below,High,7,2030
+Tijuana,2030-11,Heatwave,22.83,°C,32.0,Below,High,6,2030
+Tijuana,2030-12,Heatwave,10.18,°C,32.0,Below,Low,3,2030
+Tijuana,2030-01,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-02,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-03,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-04,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-04,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-05,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-06,Drought,0.01,mm,0.0002717856453949,Above,Low,1,2030
+Tijuana,2030-06,Flood,0.01,mm,50.0,Below,Low,1,2030
+Tijuana,2030-07,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-08,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-09,Drought,0.0,mm,0.0002717856453949,Above,Low,1,2030
+Tijuana,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-10,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-11,Drought,0.0,mm,0.0002717856453949,Above,Low,1,2030
+Tijuana,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-12,Drought,0.0,mm,0.0002717856453949,Below,Low,1,2030
+Tijuana,2030-12,Flood,0.0,mm,50.0,Below,Low,1,2030
+Tijuana,2030-01,Hurricane,1030.7,hPa,1011.0,Above,Very High,9,2030
+Tijuana,2030-02,Hurricane,1014.93,hPa,1011.0,Above,High,6,2030
+Tijuana,2030-03,Hurricane,1013.03,hPa,1011.0,Above,High,6,2030
+Tijuana,2030-04,Hurricane,1008.8,hPa,1011.0,Below,Medium,5,2030
+Tijuana,2030-05,Hurricane,1006.65,hPa,1011.0,Below,Medium,5,2030
+Tijuana,2030-06,Hurricane,1008.74,hPa,1011.0,Below,Medium,5,2030
+Tijuana,2030-07,Hurricane,1013.0,hPa,1011.0,Above,High,6,2030
+Tijuana,2030-08,Hurricane,1011.13,hPa,1011.0,Above,High,6,2030
+Tijuana,2030-09,Hurricane,1014.53,hPa,1011.0,Above,High,6,2030
+Tijuana,2030-10,Hurricane,1022.32,hPa,1011.0,Above,High,8,2030
+Tijuana,2030-11,Hurricane,1023.02,hPa,1011.0,Above,Very High,8,2030
+Tijuana,2030-12,Hurricane,1029.64,hPa,1011.0,Above,Very High,9,2030
+Tijuana,2030-01,Windstorm,5.05,m/s,11.0,Below,Low,3,2030
+Tijuana,2030-02,Windstorm,8.63,m/s,11.0,Below,Medium,4,2030
+Tijuana,2030-03,Windstorm,11.69,m/s,11.0,Above,High,6,2030
+Tijuana,2030-04,Windstorm,10.58,m/s,11.0,Below,Medium,5,2030
+Tijuana,2030-05,Windstorm,12.83,m/s,11.0,Above,High,6,2030
+Tijuana,2030-06,Windstorm,5.52,m/s,11.0,Below,Low,3,2030
+Tijuana,2030-07,Windstorm,5.0,m/s,11.0,Below,Low,3,2030
+Tijuana,2030-08,Windstorm,5.77,m/s,11.0,Below,Low,3,2030
+Tijuana,2030-09,Windstorm,6.93,m/s,11.0,Below,Medium,4,2030
+Tijuana,2030-10,Windstorm,10.56,m/s,11.0,Below,Medium,5,2030
+Tijuana,2030-11,Windstorm,5.27,m/s,11.0,Below,Low,3,2030
+Tijuana,2030-12,Windstorm,8.6,m/s,11.0,Below,Medium,4,2030
+Toulouse,2030-01,Heatwave,9.22,°C,32.0,Below,Low,3,2030
+Toulouse,2030-02,Heatwave,11.03,°C,32.0,Below,Medium,3,2030
+Toulouse,2030-03,Heatwave,13.75,°C,32.0,Below,Medium,4,2030
+Toulouse,2030-04,Heatwave,18.52,°C,32.0,Below,Medium,5,2030
+Toulouse,2030-05,Heatwave,21.71,°C,32.0,Below,Medium,5,2030
+Toulouse,2030-06,Heatwave,21.96,°C,32.0,Below,Medium,5,2030
+Toulouse,2030-07,Heatwave,23.98,°C,32.0,Below,High,6,2030
+Toulouse,2030-08,Heatwave,29.85,°C,32.0,Below,High,7,2030
+Toulouse,2030-09,Heatwave,22.64,°C,32.0,Below,High,6,2030
+Toulouse,2030-10,Heatwave,21.5,°C,32.0,Below,Medium,5,2030
+Toulouse,2030-11,Heatwave,20.04,°C,32.0,Below,Medium,5,2030
+Toulouse,2030-12,Heatwave,13.15,°C,32.0,Below,Medium,4,2030
+Toulouse,2030-01,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-01,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-02,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-03,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-04,Drought,0.19,mm,0.0112221950109527,Above,Low,1,2030
+Toulouse,2030-04,Flood,0.19,mm,50.0,Below,Low,1,2030
+Toulouse,2030-05,Drought,0.02,mm,0.0112221950109527,Above,Low,1,2030
+Toulouse,2030-05,Flood,0.02,mm,50.0,Below,Low,1,2030
+Toulouse,2030-06,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-07,Drought,0.02,mm,0.0112221950109527,Above,Low,1,2030
+Toulouse,2030-07,Flood,0.02,mm,50.0,Below,Low,1,2030
+Toulouse,2030-08,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-08,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-09,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-10,Drought,0.02,mm,0.0112221950109527,Above,Low,1,2030
+Toulouse,2030-10,Flood,0.02,mm,50.0,Below,Low,1,2030
+Toulouse,2030-11,Drought,0.0,mm,0.0112221950109527,Below,Low,1,2030
+Toulouse,2030-11,Flood,0.0,mm,50.0,Below,Low,1,2030
+Toulouse,2030-12,Drought,0.1,mm,0.0112221950109527,Above,Low,1,2030
+Toulouse,2030-12,Flood,0.1,mm,50.0,Below,Low,1,2030
+Toulouse,2030-01,Hurricane,1026.52,hPa,1011.0,Above,Very High,9,2030
+Toulouse,2030-02,Hurricane,1019.68,hPa,1011.0,Above,High,7,2030
+Toulouse,2030-03,Hurricane,1013.21,hPa,1011.0,Above,High,6,2030
+Toulouse,2030-04,Hurricane,1012.34,hPa,1011.0,Above,High,6,2030
+Toulouse,2030-05,Hurricane,1013.1,hPa,1011.0,Above,High,6,2030
+Toulouse,2030-06,Hurricane,1016.16,hPa,1011.0,Above,High,7,2030
+Toulouse,2030-07,Hurricane,1019.82,hPa,1011.0,Above,High,7,2030
+Toulouse,2030-08,Hurricane,1018.06,hPa,1011.0,Above,High,7,2030
+Toulouse,2030-09,Hurricane,1019.65,hPa,1011.0,Above,High,7,2030
+Toulouse,2030-10,Hurricane,1028.85,hPa,1011.0,Above,Very High,9,2030
+Toulouse,2030-11,Hurricane,1018.03,hPa,1011.0,Above,High,7,2030
+Toulouse,2030-12,Hurricane,1024.12,hPa,1011.0,Above,Very High,8,2030
+Toulouse,2030-01,Windstorm,11.65,m/s,11.0,Above,High,6,2030
+Toulouse,2030-02,Windstorm,12.77,m/s,11.0,Above,High,6,2030
+Toulouse,2030-03,Windstorm,14.42,m/s,11.0,Above,High,7,2030
+Toulouse,2030-04,Windstorm,6.48,m/s,11.0,Below,Medium,3,2030
+Toulouse,2030-05,Windstorm,6.06,m/s,11.0,Below,Low,3,2030
+Toulouse,2030-06,Windstorm,4.49,m/s,11.0,Below,Low,2,2030
+Toulouse,2030-07,Windstorm,3.98,m/s,11.0,Below,Low,2,2030
+Toulouse,2030-08,Windstorm,6.95,m/s,11.0,Below,Medium,4,2030
+Toulouse,2030-09,Windstorm,5.13,m/s,11.0,Below,Low,3,2030
+Toulouse,2030-10,Windstorm,11.62,m/s,11.0,Above,High,6,2030
+Toulouse,2030-11,Windstorm,8.3,m/s,11.0,Below,Medium,4,2030
+Toulouse,2030-12,Windstorm,17.31,m/s,11.0,Above,Very High,8,2030
+Paris,2030-01,Heatwave,4.08,°C,32.0,Below,Low,2,2030
+Paris,2030-02,Heatwave,7.27,°C,32.0,Below,Low,3,2030
+Paris,2030-03,Heatwave,12.48,°C,32.0,Below,Medium,4,2030
+Paris,2030-04,Heatwave,16.04,°C,32.0,Below,Medium,4,2030
+Paris,2030-05,Heatwave,17.27,°C,32.0,Below,Medium,5,2030
+Paris,2030-06,Heatwave,20.78,°C,32.0,Below,Medium,5,2030
+Paris,2030-07,Heatwave,22.03,°C,32.0,Below,Medium,5,2030
+Paris,2030-08,Heatwave,31.12,°C,32.0,Below,High,7,2030
+Paris,2030-09,Heatwave,18.28,°C,32.0,Below,Medium,5,2030
+Paris,2030-10,Heatwave,16.52,°C,32.0,Below,Medium,4,2030
+Paris,2030-11,Heatwave,16.14,°C,32.0,Below,Medium,4,2030
+Paris,2030-12,Heatwave,13.01,°C,32.0,Below,Medium,4,2030
+Paris,2030-01,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-01,Flood,0.02,mm,50.0,Below,Low,1,2030
+Paris,2030-02,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-02,Flood,0.0,mm,50.0,Below,Low,1,2030
+Paris,2030-03,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-03,Flood,0.0,mm,50.0,Below,Low,1,2030
+Paris,2030-04,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-04,Flood,0.02,mm,50.0,Below,Low,1,2030
+Paris,2030-05,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-05,Flood,0.02,mm,50.0,Below,Low,1,2030
+Paris,2030-06,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-06,Flood,0.01,mm,50.0,Below,Low,1,2030
+Paris,2030-07,Drought,0.04,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-07,Flood,0.04,mm,50.0,Below,Low,1,2030
+Paris,2030-08,Drought,0.01,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-08,Flood,0.01,mm,50.0,Below,Low,1,2030
+Paris,2030-09,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Paris,2030-10,Drought,0.0,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Paris,2030-11,Drought,0.02,mm,0.0625721248745979,Below,Low,1,2030
+Paris,2030-11,Flood,0.02,mm,50.0,Below,Low,1,2030
+Paris,2030-12,Drought,0.09,mm,0.0625721248745979,Above,Low,1,2030
+Paris,2030-12,Flood,0.09,mm,50.0,Below,Low,1,2030
+Paris,2030-01,Hurricane,1014.93,hPa,1011.0,Above,High,6,2030
+Paris,2030-02,Hurricane,1010.38,hPa,1011.0,Below,Medium,5,2030
+Paris,2030-03,Hurricane,1010.53,hPa,1011.0,Below,Medium,5,2030
+Paris,2030-04,Hurricane,1016.94,hPa,1011.0,Above,High,7,2030
+Paris,2030-05,Hurricane,1021.58,hPa,1011.0,Above,High,8,2030
+Paris,2030-06,Hurricane,1023.89,hPa,1011.0,Above,Very High,8,2030
+Paris,2030-07,Hurricane,1023.95,hPa,1011.0,Above,Very High,8,2030
+Paris,2030-08,Hurricane,1025.17,hPa,1011.0,Above,Very High,8,2030
+Paris,2030-09,Hurricane,1020.87,hPa,1011.0,Above,High,7,2030
+Paris,2030-10,Hurricane,1023.83,hPa,1011.0,Above,Very High,8,2030
+Paris,2030-11,Hurricane,1008.06,hPa,1011.0,Below,Medium,5,2030
+Paris,2030-12,Hurricane,1010.41,hPa,1011.0,Below,Medium,5,2030
+Paris,2030-01,Windstorm,11.05,m/s,11.0,Above,Medium,5,2030
+Paris,2030-02,Windstorm,10.18,m/s,11.0,Below,Medium,5,2030
+Paris,2030-03,Windstorm,8.98,m/s,11.0,Below,Medium,4,2030
+Paris,2030-04,Windstorm,9.59,m/s,11.0,Below,Medium,5,2030
+Paris,2030-05,Windstorm,8.25,m/s,11.0,Below,Medium,4,2030
+Paris,2030-06,Windstorm,4.28,m/s,11.0,Below,Low,2,2030
+Paris,2030-07,Windstorm,6.27,m/s,11.0,Below,Medium,3,2030
+Paris,2030-08,Windstorm,4.34,m/s,11.0,Below,Low,2,2030
+Paris,2030-09,Windstorm,7.94,m/s,11.0,Below,Medium,4,2030
+Paris,2030-10,Windstorm,9.48,m/s,11.0,Below,Medium,5,2030
+Paris,2030-11,Windstorm,9.0,m/s,11.0,Below,Medium,4,2030
+Paris,2030-12,Windstorm,13.8,m/s,11.0,Above,High,7,2030
+Amsterdam,2030-01,Heatwave,2.43,°C,32.0,Below,Low,2,2030
+Amsterdam,2030-02,Heatwave,3.93,°C,32.0,Below,Low,2,2030
+Amsterdam,2030-03,Heatwave,4.69,°C,32.0,Below,Low,2,2030
+Amsterdam,2030-04,Heatwave,15.88,°C,32.0,Below,Medium,4,2030
+Amsterdam,2030-05,Heatwave,17.62,°C,32.0,Below,Medium,5,2030
+Amsterdam,2030-06,Heatwave,18.26,°C,32.0,Below,Medium,5,2030
+Amsterdam,2030-07,Heatwave,20.15,°C,32.0,Below,Medium,5,2030
+Amsterdam,2030-08,Heatwave,24.92,°C,32.0,Below,High,6,2030
+Amsterdam,2030-09,Heatwave,17.83,°C,32.0,Below,Medium,5,2030
+Amsterdam,2030-10,Heatwave,17.64,°C,32.0,Below,Medium,5,2030
+Amsterdam,2030-11,Heatwave,17.17,°C,32.0,Below,Medium,5,2030
+Amsterdam,2030-12,Heatwave,8.67,°C,32.0,Below,Low,3,2030
+Amsterdam,2030-01,Drought,0.43,mm,0.032008076122475,Above,Low,2,2030
+Amsterdam,2030-01,Flood,0.43,mm,50.0,Below,Low,2,2030
+Amsterdam,2030-02,Drought,0.01,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-02,Flood,0.01,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-03,Drought,0.21,mm,0.032008076122475,Above,Low,1,2030
+Amsterdam,2030-03,Flood,0.21,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-04,Drought,0.03,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-04,Flood,0.03,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-05,Drought,0.0,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-05,Flood,0.0,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-06,Drought,0.0,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-06,Flood,0.0,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-07,Drought,0.0,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-07,Flood,0.0,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-08,Drought,0.07,mm,0.032008076122475,Above,Low,1,2030
+Amsterdam,2030-08,Flood,0.07,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-09,Drought,0.0,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-09,Flood,0.0,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-10,Drought,0.0,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-10,Flood,0.0,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-11,Drought,0.47,mm,0.032008076122475,Above,Low,2,2030
+Amsterdam,2030-11,Flood,0.47,mm,50.0,Below,Low,2,2030
+Amsterdam,2030-12,Drought,0.02,mm,0.032008076122475,Below,Low,1,2030
+Amsterdam,2030-12,Flood,0.02,mm,50.0,Below,Low,1,2030
+Amsterdam,2030-01,Hurricane,1010.94,hPa,1011.0,Below,High,6,2030
+Amsterdam,2030-02,Hurricane,1005.83,hPa,1011.0,Below,Medium,5,2030
+Amsterdam,2030-03,Hurricane,1005.44,hPa,1011.0,Below,Medium,4,2030
+Amsterdam,2030-04,Hurricane,1018.39,hPa,1011.0,Above,High,7,2030
+Amsterdam,2030-05,Hurricane,1022.8,hPa,1011.0,Above,Very High,8,2030
+Amsterdam,2030-06,Hurricane,1022.51,hPa,1011.0,Above,Very High,8,2030
+Amsterdam,2030-07,Hurricane,1022.79,hPa,1011.0,Above,Very High,8,2030
+Amsterdam,2030-08,Hurricane,1022.81,hPa,1011.0,Above,Very High,8,2030
+Amsterdam,2030-09,Hurricane,1020.7,hPa,1011.0,Above,High,7,2030
+Amsterdam,2030-10,Hurricane,1019.31,hPa,1011.0,Above,High,7,2030
+Amsterdam,2030-11,Hurricane,1003.38,hPa,1011.0,Below,Medium,4,2030
+Amsterdam,2030-12,Hurricane,1001.72,hPa,1011.0,Below,Medium,4,2030
+Amsterdam,2030-01,Windstorm,10.23,m/s,11.0,Below,Medium,5,2030
+Amsterdam,2030-02,Windstorm,17.05,m/s,11.0,Above,Very High,8,2030
+Amsterdam,2030-03,Windstorm,10.09,m/s,11.0,Below,Medium,5,2030
+Amsterdam,2030-04,Windstorm,8.63,m/s,11.0,Below,Medium,4,2030
+Amsterdam,2030-05,Windstorm,6.08,m/s,11.0,Below,Low,3,2030
+Amsterdam,2030-06,Windstorm,3.83,m/s,11.0,Below,Low,2,2030
+Amsterdam,2030-07,Windstorm,7.22,m/s,11.0,Below,Medium,4,2030
+Amsterdam,2030-08,Windstorm,6.25,m/s,11.0,Below,Low,3,2030
+Amsterdam,2030-09,Windstorm,8.24,m/s,11.0,Below,Medium,4,2030
+Amsterdam,2030-10,Windstorm,10.23,m/s,11.0,Below,Medium,5,2030
+Amsterdam,2030-11,Windstorm,13.79,m/s,11.0,Above,High,7,2030
+Amsterdam,2030-12,Windstorm,20.51,m/s,11.0,Above,Very High,9,2030
